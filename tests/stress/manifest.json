@@ -1,0 +1,79 @@
+{
+  "artifacts": {
+    "stress_calendar-gaps.json": {
+      "bytes": 22917,
+      "cases": 20,
+      "kind": "calendar-gaps",
+      "sha256": "36730b15e50ffbe5451dd85b1fde6b8cb05506f88a423e6919af8b3099047b07"
+    },
+    "stress_conflicts.json": {
+      "bytes": 42352,
+      "cases": 30,
+      "kind": "conflicts",
+      "sha256": "15dbc3a96ee2de584d78c84a9e36650d236bb3536cd15aff3839a14ca9826770"
+    },
+    "stress_dirty-rows.json": {
+      "bytes": 64231,
+      "cases": 80,
+      "kind": "dirty-rows",
+      "sha256": "84c94854a9fafee5bffc3747f6e81838f145be6758fc299bdb0d08ccf90ec12f"
+    },
+    "stress_empty-edge.json": {
+      "bytes": 7533,
+      "cases": 12,
+      "kind": "empty-edge",
+      "sha256": "8e6523ee0db74e55f3046c1f5760abd6db43cafdec5f27d7f41045d59dfeaa6c"
+    },
+    "stress_extreme-time.json": {
+      "bytes": 34745,
+      "cases": 24,
+      "kind": "extreme-time",
+      "sha256": "12416fd307191004e97cffe53a5c4edfbdb0c0dd19b7325445e24c2010a1a4b7"
+    },
+    "stress_extreme-values.json": {
+      "bytes": 3573400,
+      "cases": 20,
+      "kind": "extreme-values",
+      "sha256": "714576ff4548429abfbdd1a2fe3a56c577f18f57e2e657488ba86a937eb7c2aa"
+    },
+    "stress_large-batch.json": {
+      "bytes": 3441124,
+      "cases": 3,
+      "kind": "large-batch",
+      "sha256": "27e99ffc21c64b1e95a69007d284255a30684c422f5bb3a0409abc0e341c0716"
+    },
+    "stress_long-fields.json": {
+      "bytes": 116597,
+      "cases": 16,
+      "kind": "long-fields",
+      "sha256": "d35df1b4e81bd4ca8b6eeaf0fe1b087842a7ad731f5e5d33ad14e6316db587d7"
+    },
+    "stress_malformed-types.json": {
+      "bytes": 22461,
+      "cases": 25,
+      "kind": "malformed-types",
+      "sha256": "f43d697cc3d627b0ad857cd8192b7f67a96473759c4e6633b15e6847f3aedf29"
+    }
+  },
+  "case_count": 230,
+  "generator": "scripts/gen_stress.py",
+  "kind_counts": {
+    "calendar-gaps": 20,
+    "conflicts": 30,
+    "dirty-rows": 80,
+    "empty-edge": 12,
+    "extreme-time": 24,
+    "extreme-values": 20,
+    "large-batch": 3,
+    "long-fields": 16,
+    "malformed-types": 25
+  },
+  "large_batch_sizes": [
+    2000,
+    2500,
+    3000
+  ],
+  "not_for_truth": "判定 truth 以人工标注的金标准夹具（tests/gold/）为准；本目录产物只用于鲁棒性 / 性能验收",
+  "seed": 35,
+  "synthetic": true
+}

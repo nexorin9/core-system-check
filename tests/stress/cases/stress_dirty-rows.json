@@ -1,0 +1,2167 @@
+{
+ "cases": [
+  {
+   "case_id": "STRESS-DIRTY-0001",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-9286",
+      "occurred_at": "2026-03-09 09:03",
+      "record_id": "STRESS-R-000001",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "林晓东00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0002",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-6137",
+      "occurred_at": "2026-03-16 09:46",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "孙志强00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0003",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-2690",
+      "occurred_at": "2026-03-11 09:36",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "徐雅静00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0004",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-7218",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000004",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "郭晓东00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0005",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5517",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000005",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "徐文博00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0006",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-4256",
+      "occurred_at": "2026-03-01 09:58",
+      "record_id": "STRESS-R-000006",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "刘志强00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0007",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-0399",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000007",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "赵秀英00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0008",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-6386",
+      "occurred_at": "2026-03-23 09:52",
+      "record_id": "STRESS-R-000008",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "王雅静00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0009",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5639",
+      "occurred_at": "2026-03-04 09:49",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "林秀英00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0010",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-6099",
+      "occurred_at": "2026-03-23 09:43",
+      "record_id": "STRESS-R-000010",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "孙雅静00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0011",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-6754",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000011",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "胡志强00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0012",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-8552",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000012",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "林建国00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0013",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-8231",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000013",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "赵秀英00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0014",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-6879",
+      "occurred_at": "2026-03-12 09:53",
+      "record_id": "STRESS-R-000014",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "黄秀英00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0015",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-4726",
+      "occurred_at": "2026-03-11 09:07",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "赵海燕00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0016",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-0191",
+      "occurred_at": "2026-03-09 09:08",
+      "record_id": "STRESS-R-000016",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "马雅静00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0017",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-9594",
+      "occurred_at": "2026-03-01 09:35",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "胡雅静00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0018",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5722",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000018",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "陈晓东00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0019",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-6936",
+      "occurred_at": "2026-03-07 09:14",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "张建国00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0020",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-2670",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000020",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "马美玲00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0021",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-6867",
+      "occurred_at": "2026-03-12 09:32",
+      "record_id": "STRESS-R-000021",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "胡晓东00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0022",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-3032",
+      "occurred_at": "2026-03-18 09:02",
+      "record_id": "STRESS-R-000022",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "朱海燕00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0023",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5118",
+      "occurred_at": "2026-03-22 09:21",
+      "record_id": "STRESS-R-000023",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "胡秀英00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0024",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-3517",
+      "occurred_at": "2026-03-13 09:49",
+      "record_id": "STRESS-R-000024",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "郭晓东00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0025",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-7410",
+      "occurred_at": "2026-03-16 09:54",
+      "record_id": "STRESS-R-000025",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "刘志强00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0026",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-7924",
+      "occurred_at": "2026-03-04 09:26",
+      "record_id": "STRESS-R-000026",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "徐海燕00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0027",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-9244",
+      "occurred_at": "2026-03-10 09:40",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "胡晓东00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0028",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-4087",
+      "occurred_at": "2026-03-07 09:51",
+      "record_id": "STRESS-R-000028",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "张秀英00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0029",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-0907",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000029",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "孙美玲00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0030",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-6780",
+      "occurred_at": "2026-03-16 09:43",
+      "record_id": "STRESS-R-000030",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "马晓东00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0031",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-8698",
+      "occurred_at": "2026-03-15 09:38",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "吴晓东00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0032",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-8126",
+      "occurred_at": "2026-03-21 09:37",
+      "record_id": "STRESS-R-000032",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "徐海燕00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0033",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-4984",
+      "occurred_at": "2026-03-04 09:15",
+      "record_id": "STRESS-R-000033",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "黄秀英00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0034",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-1287",
+      "occurred_at": "2026-03-25 09:21",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "吴文博00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0035",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-8575",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000035",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "徐文博00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0036",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-2017",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000036",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "杨建国00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0037",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-2680",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000037",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "徐美玲00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0038",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-2012",
+      "occurred_at": "2026-03-08 09:50",
+      "record_id": "STRESS-R-000038",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "胡雅静00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0039",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-9009",
+      "occurred_at": "2026-03-09 09:55",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "何雅静00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0040",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-0270",
+      "occurred_at": "2026-03-11 09:56",
+      "record_id": "STRESS-R-000040",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "马志强00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0041",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-0379",
+      "occurred_at": "2026-03-19 09:10",
+      "record_id": "STRESS-R-000041",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "赵志强00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0042",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-1271",
+      "occurred_at": "2026-03-06 09:46",
+      "record_id": "STRESS-R-000042",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "张文博00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0043",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5085",
+      "occurred_at": "2026-03-07 09:28",
+      "record_id": "STRESS-R-000043",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "刘秀英00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0044",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-6677",
+      "occurred_at": "2026-03-24 09:47",
+      "record_id": "STRESS-R-000044",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "郭文博00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0045",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-1521",
+      "occurred_at": "2026-03-01 09:01",
+      "record_id": "STRESS-R-000045",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "张海燕00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0046",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-8276",
+      "occurred_at": "2026-03-01 09:50",
+      "record_id": "STRESS-R-000046",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "何美玲00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0047",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5756",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000047",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "胡建国00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0048",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-8319",
+      "occurred_at": "2026-03-07 09:47",
+      "record_id": "STRESS-R-000048",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "杨文博00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0049",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5769",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000049",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "赵美玲00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0050",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-3482",
+      "occurred_at": "2026-03-22 09:56",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "黄志强00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0051",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-1480",
+      "occurred_at": "2026-03-06 09:51",
+      "record_id": "STRESS-R-000051",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "孙晓东00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0052",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-8143",
+      "occurred_at": "2026-03-17 09:34",
+      "record_id": "STRESS-R-000052",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "刘雅静00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0053",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-3162",
+      "occurred_at": "2026-03-16 09:54",
+      "record_id": "STRESS-R-000053",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "黄秀英00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0054",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-8943",
+      "occurred_at": "2026-03-23 09:20",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "王秀英00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0055",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-7076",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000055",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "赵志强00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0056",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-3329",
+      "occurred_at": "2026-03-09 09:25",
+      "record_id": "STRESS-R-000056",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "林建国00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0057",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-2889",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000057",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "孙美玲00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0058",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5953",
+      "occurred_at": "2026-03-05 09:22",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "杨建国00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0059",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-2897",
+      "occurred_at": "2026-03-05 09:30",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "何文博00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0060",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-3368",
+      "occurred_at": "2026-03-26 09:05",
+      "record_id": "STRESS-R-000060",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "周志强00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0061",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-3609",
+      "occurred_at": "2026-03-09 09:06",
+      "record_id": "STRESS-R-000061",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "王文博00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0062",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-3814",
+      "occurred_at": "2026-03-10 09:11",
+      "record_id": "STRESS-R-000062",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "马晓东00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0063",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-3731",
+      "occurred_at": "2026-03-15 09:50",
+      "record_id": "STRESS-R-000063",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "赵晓东00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0064",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-4158",
+      "occurred_at": "2026-03-01 09:09",
+      "record_id": "STRESS-R-000064",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "黄海燕00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0065",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-7621",
+      "occurred_at": "2026-03-22 09:21",
+      "record_id": "STRESS-R-000065",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "朱建国00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0066",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-0462",
+      "occurred_at": "2026-03-05 09:09",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "胡海燕00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0067",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-7910",
+      "occurred_at": "2026-03-14 09:03",
+      "record_id": "STRESS-R-000067",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "张晓东00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0068",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-8726",
+      "occurred_at": "2026-03-07 09:57",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "胡美玲00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0069",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-6376",
+      "occurred_at": "2026-03-04 09:37",
+      "record_id": "STRESS-R-000069",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "杨雅静00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0070",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-1449",
+      "occurred_at": "2026-03-27 09:56",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "胡建国00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0071",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-7701",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000071",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "马晓东00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0072",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5642",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000072",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "陈晓东00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0073",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-8942",
+      "occurred_at": "2026-03-03 09:22",
+      "record_id": "STRESS-R-000073",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "孙志强00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0074",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-9044",
+      "occurred_at": "2026-03-16 09:13",
+      "record_id": "STRESS-R-000074",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "张建国00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0075",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-3676",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000075",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "周海燕00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0076",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-0911",
+      "occurred_at": "2026-03-03 09:45",
+      "record_id": "STRESS-R-000076",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "刘海燕00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0077",
+   "gap_field": "occurred_at",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5176",
+      "occurred_at": "",
+      "record_id": "STRESS-R-000077",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "徐志强00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0078",
+   "gap_field": "record_id",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-4968",
+      "occurred_at": "2026-03-04 09:42",
+      "record_id": "",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "徐雅静00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0079",
+   "gap_field": "ward_code",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-4852",
+      "occurred_at": "2026-03-05 09:46",
+      "record_id": "STRESS-R-000079",
+      "record_type": "查房",
+      "staff_id": "80101",
+      "staff_name": "马晓东00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": ""
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  },
+  {
+   "case_id": "STRESS-DIRTY-0080",
+   "gap_field": "record_type",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-03",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-1974",
+      "occurred_at": "2026-03-06 09:04",
+      "record_id": "STRESS-R-000080",
+      "record_type": "",
+      "staff_id": "80101",
+      "staff_name": "吴建国00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "转换拒判（E_RECORD_UNATTRIBUTABLE）可定位到行，不崩"
+   },
+   "stress_kind": "dirty-rows"
+  }
+ ],
+ "not_for_truth": "压力集只断言鲁棒性，不参与门槛计算；判定 truth 以人工标注的金标准夹具为准",
+ "stress_session": "STRESS-dirty-rows",
+ "synthetic": true
+}

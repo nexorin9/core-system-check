@@ -1,0 +1,41 @@
+case_id,ward,period,clause,人工标注expected_verdict,机器verdict,是否一致,差异原因,session_id,is_negative,negative_kind,annotator_role,match_tier,机器reason_code,判定行数,证据行条数,整改草稿条数
+GOLD-S1-001,WARD01,2026-03,CS-R01,达标,达标,是,,S1,否,,临床科室质控员,clause,,4,6,3
+GOLD-S1-006,WARD01,2026-03,CS-R02,达标,达标,是,,S1,否,,临床科室质控员,clause,,3,3,3
+GOLD-S2-004,WARD02,2026-03,CS-R03,达标,达标,是,,S2,否,,科主任,clause,,5,6,3
+GOLD-S2-005,WARD02,2026-03,CS-R04,不达标,不达标,是,机器原因码：E_BELOW_THRESHOLD,S2,否,,科主任,clause,E_BELOW_THRESHOLD,5,6,3
+GOLD-S7-007,WARD02,2026-04,CS-R05,不达标,不达标,是,机器原因码：E_SURGEON_ROUND_NOT_FOUND,S7,是,应判错,医务科质控岗,clause,E_SURGEON_ROUND_NOT_FOUND,5,6,5
+GOLD-S4-001,WARD01,2026-03,CS-R06,达标,达标,是,,S4,否,,医务科质控岗,clause,,2,2,2
+GOLD-S4-003,WARD01,2026-03,CS-R07,达标,达标,是,,S4,否,,医务科质控岗,clause,,2,2,2
+GOLD-S4-008,WARD02,2026-04,CS-R08,达标,达标,是,,S4,否,,医务科质控岗,clause,,2,2,2
+GOLD-S4-005,WARD01,2026-03,CS-R09,达标,达标,是,,S4,否,,医务科质控岗,clause,,3,3,3
+GOLD-S5-001,WARD02,2026-03,CS-R10,达标,达标,是,,S5,否,,科主任,clause,,4,5,4
+GOLD-S5-002,WARD02,2026-03,CS-R11,达标,达标,是,,S5,否,,科主任,clause,,4,5,4
+GOLD-S5-003,WARD01,2026-03,CS-R12,达标,达标,是,,S5,否,,科主任,clause,,2,2,2
+GOLD-S4-007,WARD01,2026-04,CS-R13,达标,达标,是,,S4,否,,医务科质控岗,clause,,3,3,3
+GOLD-S6-001,WARD01,2026-04,CS-R14,达标,待人工,否,结论不一致：人工期望「达标」，机器实际「待人工」；CS-R14 语义条款：本次运行未注入语义判定器，按降级口径全待人工（reason_code=E_SEMANTIC_UNAVAILABLE，降级批、非内核误判；与 gold-matrix 语义子集同口径）；机器原因码：E_SEMANTIC_UNAVAILABLE,S6,否,,医务科质控岗,clause,E_SEMANTIC_UNAVAILABLE,3,3,3
+GOLD-S1-002,WARD01,2026-03,CS-R01,达标,达标,是,,S1,否,,临床科室质控员,clause,,4,6,3
+GOLD-S1-007,WARD01,2026-03,CS-R02,不达标,不达标,是,机器原因码：E_BELOW_THRESHOLD,S1,否,,临床科室质控员,clause,E_BELOW_THRESHOLD,3,3,3
+GOLD-S2-013,WARD02,2026-03,CS-R03,不达标,不达标,是,机器原因码：E_BELOW_THRESHOLD,S2,是,应判错,科主任,clause,E_BELOW_THRESHOLD,3,3,3
+GOLD-S2-006,WARD02,2026-03,CS-R04,达标,达标,是,,S2,否,,科主任,clause,,7,9,3
+GOLD-S7-008,WARD02,2026-04,CS-R05,不达标,不达标,是,机器原因码：E_SURGEON_ROUND_NOT_FOUND,S7,是,应判错,医务科质控岗,clause,E_SURGEON_ROUND_NOT_FOUND,5,6,5
+GOLD-S4-002,WARD01,2026-03,CS-R06,不达标,不达标,是,机器原因码：E_DEADLINE_EXCEEDED,S4,否,,医务科质控岗,clause,E_DEADLINE_EXCEEDED,2,2,2
+GOLD-S4-004,WARD02,2026-03,CS-R07,达标,达标,是,,S4,否,,医务科质控岗,clause,,2,2,2
+GOLD-S8-004,WARD01,2026-04,CS-R08,不达标,不达标,是,机器原因码：E_BELOW_THRESHOLD,S8,是,应判错,临床科室质控员,clause,E_BELOW_THRESHOLD,2,2,2
+GOLD-S4-006,WARD01,2026-03,CS-R09,达标,达标,是,,S4,否,,医务科质控岗,clause,,3,3,3
+GOLD-S5-005,WARD02,2026-04,CS-R10,达标,达标,是,,S5,否,,科主任,clause,,4,5,4
+GOLD-S5-006,WARD02,2026-04,CS-R11,达标,达标,是,,S5,否,,科主任,clause,,4,5,4
+GOLD-S5-004,WARD01,2026-04,CS-R12,达标,达标,是,,S5,否,,科主任,clause,,2,2,2
+GOLD-S4-013,WARD01,2026-04,CS-R13,不达标,不达标,是,机器原因码：E_SIGNATURE_MISMATCH,S4,是,应判错,医务科质控岗,clause,E_SIGNATURE_MISMATCH,3,3,3
+GOLD-S6-002,WARD02,2026-04,CS-R14,达标,待人工,否,结论不一致：人工期望「达标」，机器实际「待人工」；CS-R14 语义条款：本次运行未注入语义判定器，按降级口径全待人工（reason_code=E_SEMANTIC_UNAVAILABLE，降级批、非内核误判；与 gold-matrix 语义子集同口径）；机器原因码：E_SEMANTIC_UNAVAILABLE；依据不一致：期望 国卫医发〔2018〕8号 · 三、会诊制度（一）定义，实际 国卫医发〔2018〕8号 · 二、三级查房制度（一）定义,S6,否,,医务科质控岗,clause,E_SEMANTIC_UNAVAILABLE,2,2,2
+GOLD-S1-003,WARD01,2026-03,CS-R01,达标,达标,是,,S1,否,,临床科室质控员,clause,,3,4,2
+GOLD-S1-008,WARD01,2026-03,CS-R02,达标,达标,是,,S1,否,,临床科室质控员,clause,,2,2,2
+GOLD-S3-008,WARD01,2026-04,CS-R03,达标,达标,是,,S3,否,,临床科室质控员,clause,,5,6,3
+GOLD-S2-014,WARD02,2026-03,CS-R04,不达标,不达标,是,机器原因码：E_BELOW_THRESHOLD,S2,是,应判错,科主任,clause,E_BELOW_THRESHOLD,5,6,3
+GOLD-S4-009,WARD02,2026-04,CS-R06,不达标,不达标,是,机器原因码：E_DEADLINE_EXCEEDED,S4,是,应判错,医务科质控岗,clause,E_DEADLINE_EXCEEDED,2,2,2
+GOLD-S4-010,WARD02,2026-03,CS-R07,不达标,不达标,是,机器原因码：E_DEADLINE_EXCEEDED,S4,是,应判错,医务科质控岗,clause,E_DEADLINE_EXCEEDED,2,2,2
+GOLD-S4-011,WARD01,2026-04,CS-R09,待人工,待人工,是,机器原因码：E_MINUTE_PRECISION_MISSING,S4,是,应判不出,医务科质控岗,clause,E_MINUTE_PRECISION_MISSING,3,3,3
+GOLD-S5-007,WARD02,2026-04,CS-R10,本期豁免,本期豁免,是,结论一致；证据差异（非门槛项，逐例披露）：期望证据片段未携带进判定行证据：急诊手术,S5,是,应判不出,科主任,clause,,3,3,3
+GOLD-S5-008,WARD02,2026-03,CS-R11,不达标,不达标,是,机器原因码：E_ELEMENT_MISSING,S5,是,应判错,科主任,clause,E_ELEMENT_MISSING,4,5,4
+GOLD-S5-009,WARD01,2026-04,CS-R12,不达标,不达标,是,机器原因码：E_ELEMENT_MISSING,S5,是,应判错,科主任,clause,E_ELEMENT_MISSING,2,2,2
+GOLD-S6-003,WARD01,2026-03,CS-R14,待人工,待人工,是,CS-R14 语义条款：本次运行未注入语义判定器，按降级口径全待人工（reason_code=E_SEMANTIC_UNAVAILABLE，降级批、非内核误判；与 gold-matrix 语义子集同口径）；机器原因码：E_SEMANTIC_UNAVAILABLE,S6,是,应判不出,医务科质控岗,clause,E_SEMANTIC_UNAVAILABLE,2,2,2
+GOLD-S1-004,WARD01,2026-03,CS-R01,不达标,不达标,是,机器原因码：E_BELOW_THRESHOLD,S1,否,,临床科室质控员,clause,E_BELOW_THRESHOLD,3,3,3

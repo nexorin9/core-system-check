@@ -1,0 +1,333 @@
+{
+  "session_id": "S7",
+  "annotation_note": "实体绑定、跨源合并与边界口径批次标注：由医务科质控岗逐条读记录后手工判定。本批全是「程序必须能拒绝而不是猜」的样本：宁可拒判交人工，也不能给出一个看起来确定的错结论。",
+  "cases": [
+    {
+      "case_id": "GOLD-S7-001",
+      "session_id": "S7",
+      "clause_code": "CS-R01",
+      "is_negative": true,
+      "negative_kind": "应拒绝",
+      "expected_verdict": "待人工",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "二、三级查房制度（二）4",
+        "quote": "工作日每天至少查房2次"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S7-R-001"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S7-R-001", "inpatient_no": "脱敏样例-0601", "ward_code": "", "record_type": "查房", "occurred_at": "2026-04-07 09:00", "staff_id": "10024", "staff_name": "李静", "staff_title": "主治医师", "text": "查房：查看患者一般情况并记录生命体征。"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-17",
+      "annotator_note": "该条记录的病区编码为空，且它前面一行同样是空值没法回填。不知道这条记录属于哪个病区就没法归到任何人的频次里，应拒判，不能默认塞进当前批次病区。",
+      "intentional_gaps": ["ward_code"]
+    },
+    {
+      "case_id": "GOLD-S7-002",
+      "session_id": "S7",
+      "clause_code": "CS-R01",
+      "is_negative": true,
+      "negative_kind": "应拒绝",
+      "expected_verdict": "待人工",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "二、三级查房制度（二）4",
+        "quote": "工作日每天至少查房2次"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S7-R-002"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S7-R-002", "inpatient_no": "脱敏样例-0602", "ward_code": "WARD01", "record_type": "查房", "occurred_at": "2026-04-07 10:00", "staff_id": "10026", "staff_name": "张伟", "staff_title": "主任医师", "text": "查房：查看患者一般情况并记录生命体征。"}
+        ],
+        "duty_slots": [
+          {"day": "2026-04-07", "staff_id": "10023", "staff_name": "张伟", "staff_level": "高", "is_workday": true, "shift": "白班"}
+        ],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-17",
+      "annotator_note": "记录上写「张伟」，排班表上的张伟工号是 10023，这条却是 10026，同名两人无法判断是哪一位。实体冲突应拒判，由科室核对工号后再判，不能择一。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S7-003",
+      "session_id": "S7",
+      "clause_code": "CS-R01",
+      "is_negative": true,
+      "negative_kind": "应拒绝",
+      "expected_verdict": "待人工",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "二、三级查房制度（二）4",
+        "quote": "工作日每天至少查房2次"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S7-R-003"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S7-R-003", "inpatient_no": "脱敏样例-0603", "ward_code": "WARD02", "record_type": "查房", "occurred_at": "2026-04-10 08:30", "staff_id": "10032", "staff_name": "赵敏", "staff_title": "主治医师", "text": "查房：查看患者术后切口并记录体温。"},
+          {"record_id": "GOLD-S7-R-003", "inpatient_no": "脱敏样例-0603", "ward_code": "WARD02", "record_type": "查房", "occurred_at": "2026-04-10 21:30", "staff_id": "10032", "staff_name": "赵敏", "staff_title": "主治医师", "text": "查房：夜间巡视患者并记录睡眠与呼吸情况。"}
+        ],
+        "duty_slots": [
+          {"day": "2026-04-10", "staff_id": "10032", "staff_name": "赵敏", "staff_level": "中", "is_workday": true, "shift": "白班"}
+        ],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-17",
+      "annotator_note": "同一记录编号两条内容不一致，是接口与文件两侧对同一编号的说法不同。按「接口为准、文件补缺」的前提，两边取值冲突时不择一，标口径冲突拒判并进冲突清单交人工核对。",
+      "intentional_gaps": ["duplicate_record_id"]
+    },
+    {
+      "case_id": "GOLD-S7-004",
+      "session_id": "S7",
+      "clause_code": "CS-R03",
+      "is_negative": true,
+      "negative_kind": "应判不出",
+      "expected_verdict": "待人工",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "二、三级查房制度（二）4",
+        "quote": "三级医师中最高级别的医师每周至少查房2次"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S7-R-005"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S7-R-005", "inpatient_no": "脱敏样例-0604", "ward_code": "WARD01", "record_type": "查房", "occurred_at": "2026-04-13 08:20", "staff_id": "10023", "staff_name": "张伟", "staff_title": "主任医师", "text": "查房：查看患者心衰指标并记录尿量，调整利尿剂方案。"}
+        ],
+        "duty_slots": [
+          {"day": "2026-04-13", "staff_id": "10023", "staff_name": "张伟", "staff_level": "", "is_workday": true, "shift": "白班"}
+        ],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-17",
+      "annotator_note": "这份排班表没有「级别」列，主任医师的查房级别无从确认。级别口径缺失时不得按最低级别兜底（那会凭空造出一堆不达标），该条应判不出等排班口径补齐。",
+      "intentional_gaps": ["staff_level"]
+    },
+    {
+      "case_id": "GOLD-S7-005",
+      "session_id": "S7",
+      "clause_code": "CS-R03",
+      "is_negative": true,
+      "negative_kind": "应判错",
+      "expected_verdict": "不达标",
+      "naive_verdict": "达标",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "二、三级查房制度（二）4",
+        "quote": "三级医师中最高级别的医师每周至少查房2次"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S7-R-006", "GOLD-S7-R-007"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-01",
+        "records": [
+          {"record_id": "GOLD-S7-R-006", "inpatient_no": "脱敏样例-0605", "ward_code": "WARD01", "record_type": "查房", "occurred_at": "2025-12-29 09:00", "staff_id": "10023", "staff_name": "张伟", "staff_title": "主任医师", "text": "查房：查看患者一般情况并记录生命体征。"},
+          {"record_id": "GOLD-S7-R-007", "inpatient_no": "脱敏样例-0606", "ward_code": "WARD01", "record_type": "查房", "occurred_at": "2026-01-05 09:00", "staff_id": "10023", "staff_name": "张伟", "staff_title": "主任医师", "text": "查房：查看患者一般情况并记录生命体征。"}
+        ],
+        "duty_slots": [
+          {"day": "2025-12-29", "staff_id": "10023", "staff_name": "张伟", "staff_level": "高", "is_workday": true, "shift": "白班"},
+          {"day": "2026-01-05", "staff_id": "10023", "staff_name": "张伟", "staff_level": "高", "is_workday": true, "shift": "白班"}
+        ],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-17",
+      "annotator_note": "两次查房分别落在 2025 年最后一周与 2026 年第一周，是两个不同的自然周，各只有 1 次，均少于最高级别医师每周 2 次，应判不达标。若把跨年这一段连起来数就会误判为达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S7-006",
+      "session_id": "S7",
+      "clause_code": "CS-R01",
+      "is_negative": true,
+      "negative_kind": "应判不出",
+      "expected_verdict": "待人工",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "二、三级查房制度（二）4",
+        "quote": "工作日每天至少查房2次"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S7-R-008"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S7-R-008", "inpatient_no": "脱敏样例-0607", "ward_code": "WARD01", "record_type": "", "occurred_at": "2026-04-15 09:00", "staff_id": "10025", "staff_name": "王强", "staff_title": "住院医师", "text": "记录正文：查房并记录患者体温变化。"}
+        ],
+        "duty_slots": [
+          {"day": "2026-04-15", "staff_id": "10025", "staff_name": "王强", "staff_level": "低", "is_workday": true, "shift": "白班"}
+        ],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-17",
+      "annotator_note": "记录类型一栏是空的，无法确定这是不是一条查房记录。正文里出现「查房」两个字不等于记录类型是查房，类型缺失时应判不出交人工确认，不得按正文关键词直接归类。",
+      "intentional_gaps": ["record_type"]
+    },
+    {
+      "case_id": "GOLD-S7-007",
+      "session_id": "S7",
+      "clause_code": "CS-R05",
+      "is_negative": true,
+      "negative_kind": "应判错",
+      "expected_verdict": "不达标",
+      "naive_verdict": "达标",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "二、三级查房制度（二）4",
+        "quote": "术者必须亲自在术前和术后24小时内查房"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S7-R-009"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S7-R-009", "inpatient_no": "脱敏样例-0608", "ward_code": "WARD02", "record_type": "查房", "occurred_at": "2026-04-18 10:30", "staff_id": "10031", "staff_name": "陈磊", "staff_title": "主任医师", "text": "查房：查看患者术后切口并记录引流量，交代康复安排。"}
+        ],
+        "duty_slots": [
+          {"day": "2026-04-18", "staff_id": "10031", "staff_name": "陈磊", "staff_level": "高", "is_workday": true, "shift": "白班"}
+        ],
+        "operations": [
+          {"operation_no": "OP-20260417-08", "staff_id": "10031", "started_at": "2026-04-17 08:00", "ended_at": "2026-04-17 09:30", "is_emergency": false}
+        ]
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-17",
+      "annotator_note": "手术 4 月 17 日 09:30 结束，术者本人 4 月 18 日 10:30 才查房，已过 25 小时，超过术后 24 小时，应判不达标。若按「术后当天有查房」判断就会误判为达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S7-008",
+      "session_id": "S7",
+      "clause_code": "CS-R05",
+      "is_negative": true,
+      "negative_kind": "应判错",
+      "expected_verdict": "不达标",
+      "naive_verdict": "达标",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "二、三级查房制度（二）4",
+        "quote": "术者必须亲自在术前和术后24小时内查房"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S7-R-010"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S7-R-010", "inpatient_no": "脱敏样例-0609", "ward_code": "WARD02", "record_type": "查房", "occurred_at": "2026-04-17 14:00", "staff_id": "10032", "staff_name": "赵敏", "staff_title": "主治医师", "text": "查房：查看患者术后切口并记录体温，交代护理观察要点。"}
+        ],
+        "duty_slots": [
+          {"day": "2026-04-17", "staff_id": "10032", "staff_name": "赵敏", "staff_level": "中", "is_workday": true, "shift": "白班"}
+        ],
+        "operations": [
+          {"operation_no": "OP-20260417-09", "staff_id": "10031", "started_at": "2026-04-17 08:00", "ended_at": "2026-04-17 09:30", "is_emergency": false}
+        ]
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-17",
+      "annotator_note": "手术台账显示术者是陈磊，但术后 4 小时内出现的查房记录是主治医师赵敏做的。制度要求术者亲自查房，这条不是术者查房，应判不达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S7-009",
+      "session_id": "S7",
+      "clause_code": "CS-R09",
+      "is_negative": true,
+      "negative_kind": "应判不出",
+      "expected_verdict": "待人工",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "七、急危重患者抢救制度（二）4",
+        "quote": "抢救完成后6小时内应当将抢救记录记入病历"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S7-R-011"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S7-R-011", "inpatient_no": "脱敏样例-0610", "ward_code": "WARD01", "record_type": "抢救", "occurred_at": "2026-04-19 20:30", "staff_id": "10024", "staff_name": "李静", "staff_title": "主治医师", "text": "抢救：患者突发心悸，予吸氧与心电监护后缓解，抢救记录已补记入病历。", "rescue_started_at": "2026-04-19 18:00", "rescue_ended_at": "", "charted_at": "2026-04-19 20:30", "host_staff_id": "10024", "signed_by": "10024"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-17",
+      "annotator_note": "抢救结束时刻没记，只有开始时刻，6 小时的时限无从算起，该条应判不出。不得拿入病历时刻或开始时刻顶替结束时刻。",
+      "intentional_gaps": ["rescue_ended_at"]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "generator": "scripts/gen_stress.py --run --perf",
+  "seed": 35,
+  "case_count": 230,
+  "record_count": 15738,
+  "duration_s": 13.031,
+  "peak_memory_bytes": 13465164,
+  "verdict_rows": 16629,
+  "reject_rows": 91,
+  "crashed_cases": 0,
+  "robustness_passed": 230,
+  "large_batch_sizes": [
+    2000,
+    2500,
+    3000
+  ],
+  "note": "峰值内存为 tracemalloc 口径（Python 层分配峰值）；耗时为墙钟秒。结构固定（schema_version），数值随环境浮动。"
+}

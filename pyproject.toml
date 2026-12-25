@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "core-system-check"
+version = "0.1.0"
+description = "核心制度执行核查系统：按《医疗质量安全核心制度要点》逐条款判定科室核心制度执行情况"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "PySide6==6.11.2",
+    "httpx>=0.27",
+    "openpyxl>=3.1",
+    "charset-normalizer>=3.3",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-qt>=4.4"]
+
+[project.scripts]
+core-system-check = "core_system_check.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+core_system_check = ["clauses/*.yaml", "clauses/basis/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

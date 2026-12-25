@@ -1,0 +1,32 @@
+# 科室人员同义词表（人工登记 · 任务 24）
+#
+# 用途：把执行记录里的「姓名 / 姓名+职称 / 工号」三种写法归一到 staff_id。
+# 登记纪律：
+#   * 每条必须带 source（登记来源）与 effective_from（生效日期）——无来源的映射不进表；
+#   * 一个姓名对应多个工号时**拒判**（E_ENTITY_CONFLICT），由登记人消歧，系统不择一；
+#   * 本文件附的样例条目全部为**脱敏占位**（姓名带「（示例）」后缀、工号取自
+#     tests/samples 合成样例），不构成任何真实姓名-工号组合。
+version: 1
+updated_at: "2026-03-01"
+
+entries:
+  - staff_name: "张伟（示例）"
+    staff_title: "主任医师"
+    staff_id: "10023"
+    ward_code: "WARD01"
+    source: "tests/samples/ward_duty_roster.csv（院内脱敏合成样例，非真实人员）"
+    effective_from: "2026-03-01"
+
+  - staff_name: "李静（示例）"
+    staff_title: "主治医师"
+    staff_id: "10024"
+    ward_code: "WARD01"
+    source: "tests/samples/ward_duty_roster.csv（院内脱敏合成样例，非真实人员）"
+    effective_from: "2026-03-01"
+
+  - staff_name: "王强（示例）"
+    staff_title: "住院医师"
+    staff_id: "10025"
+    ward_code: "WARD01"
+    source: "tests/samples/ward_duty_roster.csv（院内脱敏合成样例，非真实人员）"
+    effective_from: "2026-03-01"

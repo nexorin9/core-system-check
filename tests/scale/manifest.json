@@ -1,0 +1,52 @@
+{
+  "artifacts": {
+    "duty_roster.csv": {
+      "bytes": 80136,
+      "encoding": "utf-8",
+      "sha256": "8f934eea30a826d497224b00f0773d4251a1d28c9e9ee3e4cac7ea2d99554174"
+    },
+    "operations.csv": {
+      "bytes": 9437,
+      "encoding": "utf-8",
+      "sha256": "4c0d79fd2509c8a9b06a3544e3c4b07b337147dba1047455e1a68ba2393c8337"
+    },
+    "round_export.csv": {
+      "bytes": 386174,
+      "encoding": "gb18030",
+      "sha256": "83f9c14cbfd87f59ac41cad7c6288ccedabb231077f6a281792e100fd946f1a9"
+    },
+    "round_export.xlsx": {
+      "bytes": 161377,
+      "sha256": "01d66c298ff898d03c696647d3bc788329832e6a1c46314833722d4c9b955ed8"
+    }
+  },
+  "calendar": {
+    "label": "口径来自离线快照",
+    "source": "snapshot",
+    "versions": {
+      "2026": "cal-2026-f18e1cff"
+    }
+  },
+  "counts": {
+    "operation_rows": 159,
+    "record_rows": 2700,
+    "roster_rows": 1263
+  },
+  "generator": "scripts/gen_synthetic.py",
+  "not_for_truth": "判定 truth 以人工标注的金标准夹具（tests 下 gold/ 目录）为准；本目录产物只用于规模 / 性能 / 鲁棒性验收",
+  "params": {
+    "dirty": [],
+    "end_period": "2026-06",
+    "periods": 6,
+    "records_per_period": 150,
+    "seed": 128,
+    "start_period": "2026-01",
+    "ward_codes": [
+      "WARD01",
+      "WARD02",
+      "WARD03"
+    ],
+    "wards": 3
+  },
+  "synthetic": true
+}

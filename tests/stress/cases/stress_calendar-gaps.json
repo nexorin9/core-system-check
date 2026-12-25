@@ -1,0 +1,835 @@
+{
+ "cases": [
+  {
+   "case_id": "STRESS-CAL-0001",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "低",
+      "staff_name": "朱秀英00"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "中",
+      "staff_name": "郭志强01"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-9692",
+      "occurred_at": "2030-06-03 09:56",
+      "record_id": "STRESS-R-000001",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "朱秀英00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0002",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "低",
+      "staff_name": "赵秀英01"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-2600",
+      "occurred_at": "2030-06-03 09:31",
+      "record_id": "STRESS-R-000002",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "马志强00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0003",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "低",
+      "staff_name": "杨秀英00"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "中",
+      "staff_name": "林秀英01"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-0062",
+      "occurred_at": "2030-06-03 09:59",
+      "record_id": "STRESS-R-000003",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "杨秀英00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0004",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "中",
+      "staff_name": "徐文博01"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5729",
+      "occurred_at": "2030-06-03 09:29",
+      "record_id": "STRESS-R-000004",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "徐晓东00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0005",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "高",
+      "staff_name": "杨建国01"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "高",
+      "staff_name": "孙海燕00"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-7721",
+      "occurred_at": "2030-06-03 09:34",
+      "record_id": "STRESS-R-000005",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "孙海燕00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0006",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "低",
+      "staff_name": "杨文博00"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "中",
+      "staff_name": "林文博01"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-1381",
+      "occurred_at": "2030-06-03 09:06",
+      "record_id": "STRESS-R-000006",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "杨文博00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0007",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "高",
+      "staff_name": "李美玲00"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "中",
+      "staff_name": "郭秀英01"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-9714",
+      "occurred_at": "2030-06-03 09:27",
+      "record_id": "STRESS-R-000007",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "李美玲00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0008",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "低",
+      "staff_name": "赵志强00"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "高",
+      "staff_name": "赵志强01"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-1112",
+      "occurred_at": "2030-06-03 09:28",
+      "record_id": "STRESS-R-000008",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "赵志强00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0009",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "低",
+      "staff_name": "杨雅静01"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "中",
+      "staff_name": "徐海燕00"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-7018",
+      "occurred_at": "2030-06-03 09:25",
+      "record_id": "STRESS-R-000009",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "徐海燕00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0010",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "高",
+      "staff_name": "刘雅静00"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "高",
+      "staff_name": "朱建国01"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-3835",
+      "occurred_at": "2030-06-03 09:43",
+      "record_id": "STRESS-R-000010",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "刘雅静00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0011",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "中",
+      "staff_name": "徐建国01"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "低",
+      "staff_name": "黄志强00"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-4862",
+      "occurred_at": "2030-06-03 09:24",
+      "record_id": "STRESS-R-000011",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "黄志强00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0012",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "高",
+      "staff_name": "徐文博00"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "低",
+      "staff_name": "黄海燕01"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-0460",
+      "occurred_at": "2030-06-03 09:09",
+      "record_id": "STRESS-R-000012",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "徐文博00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0013",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "中",
+      "staff_name": "赵晓东00"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "低",
+      "staff_name": "张秀英01"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-8421",
+      "occurred_at": "2030-06-03 09:31",
+      "record_id": "STRESS-R-000013",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "赵晓东00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0014",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "高",
+      "staff_name": "刘美玲00"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "低",
+      "staff_name": "郭晓东01"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-8156",
+      "occurred_at": "2030-06-03 09:19",
+      "record_id": "STRESS-R-000014",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "刘美玲00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0015",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "中",
+      "staff_name": "林秀英00"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5839",
+      "occurred_at": "2030-06-03 09:37",
+      "record_id": "STRESS-R-000015",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "林秀英00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0016",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "中",
+      "staff_name": "徐秀英01"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "低",
+      "staff_name": "赵志强00"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-9079",
+      "occurred_at": "2030-06-03 09:53",
+      "record_id": "STRESS-R-000016",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "赵志强00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0017",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "高",
+      "staff_name": "周志强01"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "中",
+      "staff_name": "陈文博00"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-1406",
+      "occurred_at": "2030-06-03 09:03",
+      "record_id": "STRESS-R-000017",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "陈文博00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0018",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "中",
+      "staff_name": "李晓东01"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "中",
+      "staff_name": "林建国00"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-9015",
+      "occurred_at": "2030-06-03 09:54",
+      "record_id": "STRESS-R-000018",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "林建国00",
+      "staff_title": "主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0019",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "低",
+      "staff_name": "吴志强01"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-1783",
+      "occurred_at": "2030-06-03 09:00",
+      "record_id": "STRESS-R-000019",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "周秀英00",
+      "staff_title": "副主任医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  },
+  {
+   "case_id": "STRESS-CAL-0020",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80401",
+      "staff_level": "低",
+      "staff_name": "李美玲00"
+     },
+     {
+      "day": "2030-06-03",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80402",
+      "staff_level": "中",
+      "staff_name": "陈建国01"
+     }
+    ],
+    "operations": [],
+    "period": "2030-06",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-4711",
+      "occurred_at": "2030-06-03 09:06",
+      "record_id": "STRESS-R-000020",
+      "record_type": "查房",
+      "staff_id": "80401",
+      "staff_name": "李美玲00",
+      "staff_title": "主治医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD04"
+     }
+    ],
+    "ward_code": "WARD04"
+   },
+   "robustness": {
+    "expect": "未覆盖年度不崩；口径标记「口径未登记」如实随行走"
+   },
+   "stress_kind": "calendar-gaps"
+  }
+ ],
+ "not_for_truth": "压力集只断言鲁棒性，不参与门槛计算；判定 truth 以人工标注的金标准夹具为准",
+ "stress_session": "STRESS-calendar-gaps",
+ "synthetic": true
+}

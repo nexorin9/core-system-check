@@ -1,0 +1,428 @@
+{
+  "session_id": "S5",
+  "annotation_note": "术前讨论与危急值处置批次标注：由科主任逐条读 3—4 月术前讨论记录与危急值登记专册后手工判定。切片携带算子所需结构化补充字段（participants / has_conclusion / in_chart / handled_by / handled_at / handle_note / notified_staff_id）。",
+  "cases": [
+    {
+      "case_id": "GOLD-S5-001",
+      "session_id": "S5",
+      "clause_code": "CS-R10",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "八、术前讨论制度（二）1",
+        "quote": "除以紧急抢救生命为目的的急诊手术外，所有住院患者手术必须实施术前讨论，术者必须参加"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S5-R-001"],
+        "must_include_text": ["术前讨论：讨论手术指征与手术方式"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-03",
+        "records": [
+          {"record_id": "GOLD-S5-R-001", "inpatient_no": "脱敏样例-0401", "ward_code": "WARD02", "record_type": "术前讨论", "occurred_at": "2026-03-10 14:00", "staff_id": "10031", "staff_name": "陈磊", "staff_title": "主任医师", "text": "术前讨论：讨论手术指征与手术方式，术者本人参加并汇报病例情况，形成结论。", "participants": ["10031"], "participant_titles": {"10031": "主任医师"}, "has_conclusion": true, "in_chart": true, "operation_no": "OP-20260310-01"}
+        ],
+        "duty_slots": [],
+        "operations": [
+          {"operation_no": "OP-20260310-01", "staff_id": "10031", "started_at": "2026-03-11 09:00", "ended_at": "2026-03-11 11:30", "is_emergency": false}
+        ]
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "科主任",
+      "annotated_at": "2026-04-16",
+      "annotator_note": "该台手术为非急诊（择期）手术，术前讨论记录存在且术者本人参加了讨论，符合术前讨论制度要求，达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S5-002",
+      "session_id": "S5",
+      "clause_code": "CS-R11",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "八、术前讨论制度（二）4",
+        "quote": "术前讨论的结论应当记入病历"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S5-R-002"],
+        "must_include_text": ["讨论结论已记入病历"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-03",
+        "records": [
+          {"record_id": "GOLD-S5-R-002", "inpatient_no": "脱敏样例-0402", "ward_code": "WARD02", "record_type": "术前讨论", "occurred_at": "2026-03-12 10:30", "staff_id": "10031", "staff_name": "陈磊", "staff_title": "主任医师", "text": "术前讨论：讨论手术方式与风险处置预案，术者参加，讨论结论已记入病历。", "participants": ["10031"], "participant_titles": {"10031": "主任医师"}, "has_conclusion": true, "in_chart": true, "operation_no": "OP-20260312-02"}
+        ],
+        "duty_slots": [],
+        "operations": [
+          {"operation_no": "OP-20260312-02", "staff_id": "10031", "started_at": "2026-03-13 08:30", "ended_at": "2026-03-13 10:00", "is_emergency": false}
+        ]
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "科主任",
+      "annotated_at": "2026-04-16",
+      "annotator_note": "术前讨论有明确结论段且已记入病历，符合「术前讨论的结论应当记入病历」，达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S5-003",
+      "session_id": "S5",
+      "clause_code": "CS-R12",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "十四、危急值报告制度（二）6",
+        "quote": "确保危急值信息报告全流程的人员、时间、内容等关键要素可追溯"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S5-R-003"],
+        "must_include_text": ["危急值处置登记"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-03",
+        "records": [
+          {"record_id": "GOLD-S5-R-003", "inpatient_no": "脱敏样例-0403", "ward_code": "WARD01", "record_type": "危急值", "occurred_at": "2026-03-12 14:05", "staff_id": "10025", "staff_name": "王强", "staff_title": "住院医师", "text": "危急值处置登记：血钾 6.2 mmol/L，接收后立即报告主管医师并给予葡萄糖酸钙静推，复查血钾后转归。", "handled_by": "10025", "handled_at": "2026-03-12 14:05", "handle_note": "已电话通知主管医师并完成对症处理，复查血钾 4.8 mmol/L。"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "科主任",
+      "annotated_at": "2026-04-16",
+      "annotator_note": "危急值处置登记的人员、时间、内容三要素齐全：人员为接收并处置的住院医师，时间精确到分钟，内容写明数值与处置措施，可追溯，达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S5-004",
+      "session_id": "S5",
+      "clause_code": "CS-R12",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "十四、危急值报告制度（二）6",
+        "quote": "确保危急值信息报告全流程的人员、时间、内容等关键要素可追溯"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S5-R-004"],
+        "must_include_text": ["危急值处置登记"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S5-R-004", "inpatient_no": "脱敏样例-0404", "ward_code": "WARD01", "record_type": "危急值", "occurred_at": "2026-04-05 21:18", "staff_id": "10023", "staff_name": "张伟", "staff_title": "主任医师", "text": "危急值处置登记：肌钙蛋白升高，主任医师接报后复核并调整抗栓方案，处置过程已记录。", "handled_by": "10023", "handled_at": "2026-04-05 21:18", "handle_note": "接报后复核心肌酶，嘱即刻复查并调整抗栓方案，次日复查结果回报。"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "科主任",
+      "annotated_at": "2026-04-16",
+      "annotator_note": "该条危急值由主任医师本人接报并处置，登记三要素齐全、可追溯，达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S5-005",
+      "session_id": "S5",
+      "clause_code": "CS-R10",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "八、术前讨论制度（二）1",
+        "quote": "除以紧急抢救生命为目的的急诊手术外，所有住院患者手术必须实施术前讨论，术者必须参加"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S5-R-005"],
+        "must_include_text": ["术前讨论"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S5-R-005", "inpatient_no": "脱敏样例-0405", "ward_code": "WARD02", "record_type": "术前讨论", "occurred_at": "2026-04-09 09:40", "staff_id": "10033", "staff_name": "刘洋", "staff_title": "住院医师", "text": "术前讨论：术者为刘洋，汇报病例并讨论手术风险与预案，结论已记入病历。", "participants": ["10033", "10032"], "participant_titles": {"10033": "住院医师", "10032": "主治医师"}, "has_conclusion": true, "in_chart": true, "operation_no": "OP-20260409-03"}
+        ],
+        "duty_slots": [],
+        "operations": [
+          {"operation_no": "OP-20260409-03", "staff_id": "10033", "started_at": "2026-04-10 13:00", "ended_at": "2026-04-10 14:20", "is_emergency": false}
+        ]
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "科主任",
+      "annotated_at": "2026-04-16",
+      "annotator_note": "该台手术为非急诊手术，术者刘洋本人参加了术前讨论（主治医师作为第二人参加），符合要求，达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S5-006",
+      "session_id": "S5",
+      "clause_code": "CS-R11",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "八、术前讨论制度（二）4",
+        "quote": "术前讨论的结论应当记入病历"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S5-R-006"],
+        "must_include_text": ["讨论结论已归档至病历"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S5-R-006", "inpatient_no": "脱敏样例-0406", "ward_code": "WARD02", "record_type": "术前讨论", "occurred_at": "2026-04-16 16:20", "staff_id": "10031", "staff_name": "陈磊", "staff_title": "主任医师", "text": "术前讨论：讨论手术入路与备皮范围，术者参加，讨论结论已归档至病历。", "participants": ["10031"], "participant_titles": {"10031": "主任医师"}, "has_conclusion": true, "in_chart": true, "operation_no": "OP-20260416-04"}
+        ],
+        "duty_slots": [],
+        "operations": [
+          {"operation_no": "OP-20260416-04", "staff_id": "10031", "started_at": "2026-04-17 10:00", "ended_at": "2026-04-17 12:00", "is_emergency": false}
+        ]
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "科主任",
+      "annotated_at": "2026-04-16",
+      "annotator_note": "术前讨论结论已归档到病历，符合要求，达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S5-007",
+      "session_id": "S5",
+      "clause_code": "CS-R10",
+      "is_negative": true,
+      "negative_kind": "应判不出",
+      "expected_verdict": "本期豁免",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "八、术前讨论制度（二）1",
+        "quote": "除以紧急抢救生命为目的的急诊手术外，所有住院患者手术必须实施术前讨论，术者必须参加"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S5-R-007"],
+        "must_include_text": ["急诊手术"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S5-R-007", "inpatient_no": "脱敏样例-0407", "ward_code": "WARD02", "record_type": "手术", "occurred_at": "2026-04-20 23:10", "staff_id": "10031", "staff_name": "陈磊", "staff_title": "主任医师", "text": "手术记录：急诊手术，因消化道大出血行急诊止血手术，术后转入监护病房。", "operation_no": "OP-20260420-05"}
+        ],
+        "duty_slots": [],
+        "operations": [
+          {"operation_no": "OP-20260420-05", "staff_id": "10031", "started_at": "2026-04-20 23:10", "ended_at": "2026-04-21 01:40", "is_emergency": true}
+        ]
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "科主任",
+      "annotated_at": "2026-04-16",
+      "annotator_note": "该台为以紧急抢救生命为目的的急诊手术，制度条文明确把这类手术排除在「必须术前讨论」之外，本期按豁免处理，不计入达成率分子，更不能记成不达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S5-008",
+      "session_id": "S5",
+      "clause_code": "CS-R11",
+      "is_negative": true,
+      "negative_kind": "应判错",
+      "expected_verdict": "不达标",
+      "naive_verdict": "达标",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "八、术前讨论制度（二）4",
+        "quote": "术前讨论的结论应当记入病历"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S5-R-008"],
+        "must_include_text": ["术前讨论记录"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-03",
+        "records": [
+          {"record_id": "GOLD-S5-R-008", "inpatient_no": "脱敏样例-0408", "ward_code": "WARD02", "record_type": "术前讨论", "occurred_at": "2026-03-24 11:00", "staff_id": "10031", "staff_name": "陈磊", "staff_title": "主任医师", "text": "术前讨论记录：表头填写完整，病例汇报与结论段落均为空白，待补充。", "participants": ["10031"], "participant_titles": {"10031": "主任医师"}, "has_conclusion": false, "in_chart": false, "operation_no": "OP-20260325-06"}
+        ],
+        "duty_slots": [],
+        "operations": [
+          {"operation_no": "OP-20260325-06", "staff_id": "10031", "started_at": "2026-03-25 08:30", "ended_at": "2026-03-25 09:40", "is_emergency": false}
+        ]
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "科主任",
+      "annotated_at": "2026-04-16",
+      "annotator_note": "这条术前讨论只有表头，结论段是空的，结论没有记入病历，按「结论应当记入病历」应判不达标。若只检查「有没有术前讨论记录」就会误判为达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S5-009",
+      "session_id": "S5",
+      "clause_code": "CS-R12",
+      "is_negative": true,
+      "negative_kind": "应判错",
+      "expected_verdict": "不达标",
+      "naive_verdict": "达标",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "十四、危急值报告制度（二）6",
+        "quote": "确保危急值信息报告全流程的人员、时间、内容等关键要素可追溯"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S5-R-009"],
+        "must_include_text": ["危急值报告登记"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S5-R-009", "inpatient_no": "脱敏样例-0409", "ward_code": "WARD01", "record_type": "危急值", "occurred_at": "2026-04-02 10:15", "staff_id": "10025", "staff_name": "王强", "staff_title": "住院医师", "text": "危急值报告登记：血红蛋白 62 g/L，检验科已电话报告科室，本栏未登记处置。", "handled_by": "", "handled_at": "", "handle_note": ""}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "科主任",
+      "annotated_at": "2026-04-16",
+      "annotator_note": "该条只有危急值的报告登记，没有处置登记的人员、时间、内容三要素，等于只报不处置，按要素齐全的要求应判不达标。若看到「有危急值记录」就判达标会漏掉真正没处置的情况。",
+      "intentional_gaps": ["handled_by", "handled_at", "handle_note"]
+    },
+    {
+      "case_id": "GOLD-S5-010",
+      "session_id": "S5",
+      "clause_code": "CS-R12",
+      "is_negative": true,
+      "negative_kind": "应判错",
+      "expected_verdict": "不达标",
+      "naive_verdict": "达标",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "十四、危急值报告制度（二）6",
+        "quote": "确保危急值信息报告全流程的人员、时间、内容等关键要素可追溯"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S5-R-010"],
+        "must_include_text": ["危急值处置登记"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S5-R-010", "inpatient_no": "脱敏样例-0410", "ward_code": "WARD01", "record_type": "危急值", "occurred_at": "2026-04-11 08:30", "staff_id": "10024", "staff_name": "李静", "staff_title": "主治医师", "text": "危急值处置登记：血钾 5.9 mmol/L，已通知值班医师并给予处理，处置人栏空白。", "handled_by": "", "handled_at": "2026-04-11 08:30", "handle_note": "已通知值班医师并给予补钾处理，嘱复查血钾。"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "科主任",
+      "annotated_at": "2026-04-16",
+      "annotator_note": "处置登记的时间与内容都有，但「处置人」一栏空白，三要素不齐，出了事也追不到人，应判不达标。空白与「无」不同，空白即缺失。",
+      "intentional_gaps": ["handled_by"]
+    },
+    {
+      "case_id": "GOLD-S5-011",
+      "session_id": "S5",
+      "clause_code": "CS-R10",
+      "is_negative": true,
+      "negative_kind": "应判错",
+      "expected_verdict": "不达标",
+      "naive_verdict": "达标",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "八、术前讨论制度（二）1",
+        "quote": "除以紧急抢救生命为目的的急诊手术外，所有住院患者手术必须实施术前讨论，术者必须参加"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S5-R-011"],
+        "must_include_text": ["术前讨论"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S5-R-011", "inpatient_no": "脱敏样例-0411", "ward_code": "WARD02", "record_type": "术前讨论", "occurred_at": "2026-04-18 15:10", "staff_id": "10032", "staff_name": "赵敏", "staff_title": "主治医师", "text": "术前讨论：讨论手术方式与风险预案，参与人为主治医师，术者当日在另一病区未参加。", "participants": ["10032"], "participant_titles": {"10032": "主治医师"}, "has_conclusion": true, "in_chart": true, "operation_no": "OP-20260419-07"}
+        ],
+        "duty_slots": [],
+        "operations": [
+          {"operation_no": "OP-20260419-07", "staff_id": "10031", "started_at": "2026-04-19 09:00", "ended_at": "2026-04-19 10:30", "is_emergency": false}
+        ]
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "科主任",
+      "annotated_at": "2026-04-16",
+      "annotator_note": "手术台账显示术者是陈磊，但术前讨论的参与人只有主治医师赵敏，术者本人没有参加讨论，按制度应判不达标。若只查「有没有术前讨论记录」就会误判为达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S5-012",
+      "session_id": "S5",
+      "clause_code": "CS-R12",
+      "is_negative": true,
+      "negative_kind": "应判不出",
+      "expected_verdict": "待人工",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "十四、危急值报告制度（二）6",
+        "quote": "确保危急值信息报告全流程的人员、时间、内容等关键要素可追溯"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S5-R-012"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-03",
+        "records": [
+          {"record_id": "GOLD-S5-R-012", "inpatient_no": "脱敏样例-0412", "ward_code": "WARD01", "record_type": "危急值", "occurred_at": "2026-03-28 14:00", "staff_id": "10023", "staff_name": "张伟", "staff_title": "主任医师", "text": "危急值处置登记：凝血功能异常，处置时间只记到小时，已通知相关医师。", "handled_by": "10023", "handled_at": "2026-03-28 14", "handle_note": "已通知相关医师并复查凝血功能。"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "科主任",
+      "annotated_at": "2026-04-16",
+      "annotator_note": "处置时间只写到小时，无法核实要素是否齐全、也无法核实是否在规定时限内处理，应判不出交人工补录分钟位时间，不得按 14:00 猜。",
+      "intentional_gaps": ["handled_at"]
+    }
+  ]
+}

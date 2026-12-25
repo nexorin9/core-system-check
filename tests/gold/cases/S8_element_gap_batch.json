@@ -1,0 +1,144 @@
+{
+  "session_id": "S8",
+  "annotation_note": "要素缺项与语义边界批次标注：由临床科室质控员逐条读记录后手工判定。本批覆盖「要素缺一项」「计划性表述」「要素缺时刻」三类典型缺口。",
+  "cases": [
+    {
+      "case_id": "GOLD-S8-001",
+      "session_id": "S8",
+      "clause_code": "CS-R14",
+      "is_negative": true,
+      "negative_kind": "应判不出",
+      "expected_verdict": "待人工",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "二、三级查房制度（一）定义",
+        "quote": "由不同级别的医师以查房的形式实施患者评估、制定与调整诊疗方案、观察诊疗效果等医疗活动的制度"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S8-R-001"],
+        "must_include_text": ["择日查房"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S8-R-001", "inpatient_no": "脱敏样例-0701", "ward_code": "WARD01", "record_type": "查房", "occurred_at": "2026-04-20 08:40", "staff_id": "10025", "staff_name": "王强", "staff_title": "住院医师", "text": "择日查房，科室另行安排时间"}
+        ],
+        "duty_slots": [
+          {"day": "2026-04-20", "staff_id": "10025", "staff_name": "王强", "staff_level": "低", "is_workday": true, "shift": "白班"}
+        ],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "临床科室质控员",
+      "annotated_at": "2026-04-17",
+      "annotator_note": "正文写「择日查房，科室另行安排时间」，是安排不是已完成的查房，不能计一次执行，应判不出。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S8-002",
+      "session_id": "S8",
+      "clause_code": "CS-R12",
+      "is_negative": true,
+      "negative_kind": "应判错",
+      "expected_verdict": "不达标",
+      "naive_verdict": "达标",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "十四、危急值报告制度（二）6",
+        "quote": "确保危急值信息报告全流程的人员、时间、内容等关键要素可追溯"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S8-R-002"],
+        "must_include_text": ["危急值处置登记"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S8-R-002", "inpatient_no": "脱敏样例-0702", "ward_code": "WARD02", "record_type": "危急值", "occurred_at": "2026-04-21 19:22", "staff_id": "10032", "staff_name": "赵敏", "staff_title": "主治医师", "text": "危急值处置登记：血红蛋白 58 g/L，已通知主管医师，处置内容栏空白。", "handled_by": "10032", "handled_at": "2026-04-21 19:22", "handle_note": ""}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "临床科室质控员",
+      "annotated_at": "2026-04-17",
+      "annotator_note": "处置登记的人员与时间都有，「内容」一栏空白，三要素不齐、无从追溯处置措施，应判不达标。空白不等于「无」。",
+      "intentional_gaps": ["handle_note"]
+    },
+    {
+      "case_id": "GOLD-S8-003",
+      "session_id": "S8",
+      "clause_code": "CS-R07",
+      "is_negative": true,
+      "negative_kind": "应判不出",
+      "expected_verdict": "待人工",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "三、会诊制度（二）2",
+        "quote": "普通会诊应当在会诊发出后24小时内完成"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S8-R-003"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S8-R-003", "inpatient_no": "脱敏样例-0703", "ward_code": "WARD02", "record_type": "会诊", "occurred_at": "2026-04-22 11:00", "staff_id": "10033", "staff_name": "刘洋", "staff_title": "住院医师", "text": "普通会诊：应消化内科请求，已到床旁评估，会诊单尚未回填完成时间。", "is_urgent": false, "requested_at": "2026-04-22 09:00", "completed_at": ""}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "临床科室质控员",
+      "annotated_at": "2026-04-17",
+      "annotator_note": "普通会诊有请求发出时刻但没有完成时刻，24 小时时限算不出来，应判不出交人工补录，不得拿记录创建时间当完成时间。",
+      "intentional_gaps": ["completed_at"]
+    },
+    {
+      "case_id": "GOLD-S8-004",
+      "session_id": "S8",
+      "clause_code": "CS-R08",
+      "is_negative": true,
+      "negative_kind": "应判错",
+      "expected_verdict": "不达标",
+      "naive_verdict": "达标",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "六、疑难病例讨论制度（二）4",
+        "quote": "参加疑难病例讨论成员中应当至少有2人具有主治及以上专业技术职务任职资格"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S8-R-004"],
+        "must_include_text": ["参加讨论人员"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S8-R-004", "inpatient_no": "脱敏样例-0704", "ward_code": "WARD01", "record_type": "疑难病例讨论", "occurred_at": "2026-04-23 16:30", "staff_id": "10023", "staff_name": "张伟", "staff_title": "主任医师", "text": "疑难病例讨论：讨论一例反复心衰病例的方案，参加讨论人员：主任医师一人、住院医师一人，结论已记入病历。", "participants": ["10023", "10025"], "participant_titles": {"10023": "主任医师", "10025": "住院医师"}}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "临床科室质控员",
+      "annotated_at": "2026-04-17",
+      "annotator_note": "参加讨论的两人中只有 1 人（主任医师）具备主治及以上任职资格，住院医师不计入，主治及以上人数未达 2 人，应判不达标。若只看「有没有讨论记录」就会误判为达标。",
+      "intentional_gaps": []
+    }
+  ]
+}

@@ -1,0 +1,732 @@
+{
+ "cases": [
+  {
+   "case_id": "STRESS-MAL-0001",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-4509",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:27",
+      "record_id": "STRESS-R-000001",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "赵海燕00",
+      "staff_title": "主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0002",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-4660",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:20",
+      "record_id": "STRESS-R-000002",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "周晓东00",
+      "staff_title": "副主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0003",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-6504",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:59",
+      "record_id": "STRESS-R-000003",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "赵文博00",
+      "staff_title": "主治医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0004",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-7217",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:54",
+      "record_id": "STRESS-R-000004",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "杨志强00",
+      "staff_title": "副主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0005",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-1090",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:35",
+      "record_id": "STRESS-R-000005",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "朱秀英00",
+      "staff_title": "主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0006",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-2460",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:11",
+      "record_id": "STRESS-R-000006",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "周文博00",
+      "staff_title": "主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0007",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-8856",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:13",
+      "record_id": "STRESS-R-000007",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "吴晓东00",
+      "staff_title": "住院医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0008",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-7982",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:54",
+      "record_id": "STRESS-R-000008",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "孙美玲00",
+      "staff_title": "主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0009",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-0305",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:30",
+      "record_id": "STRESS-R-000009",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "刘雅静00",
+      "staff_title": "住院医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0010",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-6726",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:42",
+      "record_id": "STRESS-R-000010",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "杨雅静00",
+      "staff_title": "主治医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0011",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-4077",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:27",
+      "record_id": "STRESS-R-000011",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "周建国00",
+      "staff_title": "住院医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0012",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-2409",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:53",
+      "record_id": "STRESS-R-000012",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "马海燕00",
+      "staff_title": "主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0013",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-0377",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:04",
+      "record_id": "STRESS-R-000013",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "杨志强00",
+      "staff_title": "主治医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0014",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-4434",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:37",
+      "record_id": "STRESS-R-000014",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "王海燕00",
+      "staff_title": "主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0015",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-0351",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:04",
+      "record_id": "STRESS-R-000015",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "郭雅静00",
+      "staff_title": "住院医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0016",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-5896",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:52",
+      "record_id": "STRESS-R-000016",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "孙文博00",
+      "staff_title": "主治医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0017",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-1526",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:03",
+      "record_id": "STRESS-R-000017",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "王文博00",
+      "staff_title": "副主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0018",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-8017",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:51",
+      "record_id": "STRESS-R-000018",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "何晓东00",
+      "staff_title": "住院医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0019",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-9895",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:55",
+      "record_id": "STRESS-R-000019",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "杨雅静00",
+      "staff_title": "副主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0020",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-9049",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:50",
+      "record_id": "STRESS-R-000020",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "赵志强00",
+      "staff_title": "副主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0021",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-6607",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:31",
+      "record_id": "STRESS-R-000021",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "胡美玲00",
+      "staff_title": "主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0022",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-9086",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:26",
+      "record_id": "STRESS-R-000022",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "朱雅静00",
+      "staff_title": "住院医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0023",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-8223",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:37",
+      "record_id": "STRESS-R-000023",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "黄志强00",
+      "staff_title": "主治医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0024",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-5340",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:06",
+      "record_id": "STRESS-R-000024",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "朱雅静00",
+      "staff_title": "主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  },
+  {
+   "case_id": "STRESS-MAL-0025",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-08",
+    "records": [
+     {
+      "arrived_at": "not-a-time",
+      "inpatient_no": "脱敏样例-7807",
+      "is_urgent": "yes",
+      "occurred_at": "2026-08-19 11:32",
+      "record_id": "STRESS-R-000025",
+      "record_type": "会诊",
+      "requested_at": "2026-08-19 11:00",
+      "staff_id": "80101",
+      "staff_name": "孙文博00",
+      "staff_title": "副主任医师",
+      "text": "会诊记录：应兄弟科室请求会诊，查看患者并给出会诊意见，专科用药调整建议已记录。",
+      "ward_code": "WARD01"
+     }
+    ],
+    "ward_code": "WARD01"
+   },
+   "robustness": {
+    "expect": "畸形布尔/时间不崩：按未交付处理，缺项说明随行走"
+   },
+   "stress_kind": "malformed-types"
+  }
+ ],
+ "not_for_truth": "压力集只断言鲁棒性，不参与门槛计算；判定 truth 以人工标注的金标准夹具为准",
+ "stress_session": "STRESS-malformed-types",
+ "synthetic": true
+}

@@ -1,0 +1,550 @@
+{
+  "session_id": "S4",
+  "annotation_note": "会诊时限与抢救记录批次标注：由医务科质控岗逐条读 3—4 月会诊单与抢救记录后手工判定。会诊与抢救切片在基础字段之外携带算子所需的结构化补充字段（requested_at / arrived_at / completed_at / is_urgent / rescue_ended_at / charted_at / signed_by / host_staff_id），字段缺失一律写进 intentional_gaps。",
+  "cases": [
+    {
+      "case_id": "GOLD-S4-001",
+      "session_id": "S4",
+      "clause_code": "CS-R06",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "三、会诊制度（二）2",
+        "quote": "机构内急会诊应当在会诊请求发出后10分钟内到位"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-001"],
+        "must_include_text": ["已于 10:08 到床旁评估"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-03",
+        "records": [
+          {"record_id": "GOLD-S4-R-001", "inpatient_no": "脱敏样例-0301", "ward_code": "WARD01", "record_type": "会诊", "occurred_at": "2026-03-02 10:08", "staff_id": "10032", "staff_name": "赵敏", "staff_title": "主治医师", "text": "急会诊：应心内科二线医师请求，已于 10:08 到床旁评估，给出诊疗意见并记入会诊单。", "is_urgent": true, "requested_at": "2026-03-02 10:00", "arrived_at": "2026-03-02 10:08"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "急会诊请求 10:00 发出，医师 10:08 到床旁，间隔 8 分钟，在 10 分钟内，达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S4-002",
+      "session_id": "S4",
+      "clause_code": "CS-R06",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "不达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "三、会诊制度（二）2",
+        "quote": "机构内急会诊应当在会诊请求发出后10分钟内到位"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-002"],
+        "must_include_text": ["已于 14:33 到床旁评估"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-03",
+        "records": [
+          {"record_id": "GOLD-S4-R-002", "inpatient_no": "脱敏样例-0302", "ward_code": "WARD01", "record_type": "会诊", "occurred_at": "2026-03-04 14:33", "staff_id": "10032", "staff_name": "赵敏", "staff_title": "主治医师", "text": "急会诊：应心内科二线医师请求，已于 14:33 到床旁评估，给出诊疗意见并记入会诊单。", "is_urgent": true, "requested_at": "2026-03-04 14:20", "arrived_at": "2026-03-04 14:33"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "急会诊请求 14:20 发出、14:33 到位，间隔 13 分钟，超过 10 分钟，判不达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S4-003",
+      "session_id": "S4",
+      "clause_code": "CS-R07",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "三、会诊制度（二）2",
+        "quote": "普通会诊应当在会诊发出后24小时内完成"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-003"],
+        "must_include_text": ["普通会诊意见已记入会诊单"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-03",
+        "records": [
+          {"record_id": "GOLD-S4-R-003", "inpatient_no": "脱敏样例-0303", "ward_code": "WARD01", "record_type": "会诊", "occurred_at": "2026-03-03 20:00", "staff_id": "10024", "staff_name": "李静", "staff_title": "主治医师", "text": "普通会诊：应肾内科请求会诊，当日完成床旁评估，普通会诊意见已记入会诊单。", "is_urgent": false, "requested_at": "2026-03-03 09:00", "completed_at": "2026-03-03 20:00"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "普通会诊 3 月 3 日 09:00 发出、当日 20:00 完成，间隔 11 小时，在 24 小时内，达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S4-004",
+      "session_id": "S4",
+      "clause_code": "CS-R07",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "三、会诊制度（二）2",
+        "quote": "普通会诊应当在会诊发出后24小时内完成"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-004"],
+        "must_include_text": ["次日完成并记录会诊意见"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-03",
+        "records": [
+          {"record_id": "GOLD-S4-R-004", "inpatient_no": "脱敏样例-0304", "ward_code": "WARD02", "record_type": "会诊", "occurred_at": "2026-03-03 08:00", "staff_id": "10032", "staff_name": "赵敏", "staff_title": "主治医师", "text": "普通会诊：应消化内科请求会诊，次日完成并记录会诊意见，处置意见已写入病程。", "is_urgent": false, "requested_at": "2026-03-02 09:00", "completed_at": "2026-03-03 08:00"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "普通会诊 3 月 2 日 09:00 发出、3 月 3 日 08:00 完成，间隔 23 小时，在 24 小时内，达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S4-005",
+      "session_id": "S4",
+      "clause_code": "CS-R09",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "七、急危重患者抢救制度（二）4",
+        "quote": "抢救完成后6小时内应当将抢救记录记入病历"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-005"],
+        "must_include_text": ["抢救记录已记入病历"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-03",
+        "records": [
+          {"record_id": "GOLD-S4-R-005", "inpatient_no": "脱敏样例-0305", "ward_code": "WARD01", "record_type": "抢救", "occurred_at": "2026-03-04 15:40", "staff_id": "10023", "staff_name": "张伟", "staff_title": "主任医师", "text": "抢救：患者突发室颤，予除颤与心肺复苏后恢复窦性心律，抢救记录已记入病历。", "rescue_started_at": "2026-03-04 09:40", "rescue_ended_at": "2026-03-04 10:20", "charted_at": "2026-03-04 15:40", "host_staff_id": "10023", "signed_by": "10023"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "抢救 10:20 结束，15:40 记入病历，间隔 5 小时 20 分，在 6 小时内，且时刻精确到分钟、主持人已签字，达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S4-006",
+      "session_id": "S4",
+      "clause_code": "CS-R09",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "七、急危重患者抢救制度（二）4",
+        "quote": "抢救完成后6小时内应当将抢救记录记入病历"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-006"],
+        "must_include_text": ["抢救经过与用药已补记入病历"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-03",
+        "records": [
+          {"record_id": "GOLD-S4-R-006", "inpatient_no": "脱敏样例-0306", "ward_code": "WARD01", "record_type": "抢救", "occurred_at": "2026-03-06 03:50", "staff_id": "10024", "staff_name": "李静", "staff_title": "主治医师", "text": "抢救：患者夜间突发胸痛，予硝酸酯类药物治疗后缓解，抢救经过与用药已补记入病历。", "rescue_started_at": "2026-03-05 22:10", "rescue_ended_at": "2026-03-05 22:55", "charted_at": "2026-03-06 03:50", "host_staff_id": "10024", "signed_by": "10024"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "抢救 3 月 5 日 22:55 结束、3 月 6 日 03:50 补记入病历，间隔 4 小时 55 分，在 6 小时内，达标。跨零点按同一场抢救计算，不按自然日拆。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S4-007",
+      "session_id": "S4",
+      "clause_code": "CS-R13",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "七、急危重患者抢救制度（二）4",
+        "quote": "主持抢救的人员应当审核并签字"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-007"],
+        "must_include_text": ["主持人已审核并签字"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S4-R-007", "inpatient_no": "脱敏样例-0307", "ward_code": "WARD01", "record_type": "抢救", "occurred_at": "2026-04-03 09:25", "staff_id": "10024", "staff_name": "李静", "staff_title": "主治医师", "text": "抢救：患者突发意识障碍，予吸氧与降压治疗后转平稳，抢救记录已入病历，主持人已审核并签字。", "rescue_started_at": "2026-04-03 08:10", "rescue_ended_at": "2026-04-03 08:45", "charted_at": "2026-04-03 09:25", "host_staff_id": "10024", "signed_by": "10024"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "本次抢救由主治医师李静主持，签字人与主持人一致，符合主持抢救的人员审核并签字的要求，达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S4-008",
+      "session_id": "S4",
+      "clause_code": "CS-R08",
+      "is_negative": false,
+      "negative_kind": "",
+      "expected_verdict": "达标",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "六、疑难病例讨论制度（二）4",
+        "quote": "参加疑难病例讨论成员中应当至少有2人具有主治及以上专业技术职务任职资格"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-008"],
+        "must_include_text": ["参加讨论人员：主任医师、主治医师各一人"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S4-R-008", "inpatient_no": "脱敏样例-0308", "ward_code": "WARD02", "record_type": "疑难病例讨论", "occurred_at": "2026-04-02 15:00", "staff_id": "10031", "staff_name": "陈磊", "staff_title": "主任医师", "text": "疑难病例讨论：讨论术后持续发热病例的处理方案，参加讨论人员：主任医师、主治医师各一人，结论已记入病历。", "participants": ["10031", "10032"], "participant_titles": {"10031": "主任医师", "10032": "主治医师"}}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "参加讨论的两人中，主任医师与主治医师各 1 人，主治及以上专业技术职务任职资格者达到 2 人，符合要求，达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S4-009",
+      "session_id": "S4",
+      "clause_code": "CS-R06",
+      "is_negative": true,
+      "negative_kind": "应判错",
+      "expected_verdict": "不达标",
+      "naive_verdict": "达标",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "三、会诊制度（二）2",
+        "quote": "机构内急会诊应当在会诊请求发出后10分钟内到位"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-009"],
+        "must_include_text": ["已于 09:12 到床旁评估"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S4-R-009", "inpatient_no": "脱敏样例-0309", "ward_code": "WARD02", "record_type": "会诊", "occurred_at": "2026-04-06 09:12", "staff_id": "10032", "staff_name": "赵敏", "staff_title": "主治医师", "text": "急会诊：应普外科请求会诊，已于 09:12 到床旁评估，给出诊疗意见并记入会诊单。", "is_urgent": true, "requested_at": "2026-04-06 09:00", "arrived_at": "2026-04-06 09:12"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "急会诊请求 09:00 发出、09:12 到位，超出 10 分钟 2 分钟，应判不达标。若只按「同一小时内」判断就会误判为达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S4-010",
+      "session_id": "S4",
+      "clause_code": "CS-R07",
+      "is_negative": true,
+      "negative_kind": "应判错",
+      "expected_verdict": "不达标",
+      "naive_verdict": "达标",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "三、会诊制度（二）2",
+        "quote": "普通会诊应当在会诊发出后24小时内完成"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-010"],
+        "must_include_text": ["次日中午完成并记录会诊意见"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-03",
+        "records": [
+          {"record_id": "GOLD-S4-R-010", "inpatient_no": "脱敏样例-0310", "ward_code": "WARD02", "record_type": "会诊", "occurred_at": "2026-03-03 12:00", "staff_id": "10032", "staff_name": "赵敏", "staff_title": "主治医师", "text": "普通会诊：应呼吸科请求会诊，次日中午完成并记录会诊意见，处置意见已写入病程。", "is_urgent": false, "requested_at": "2026-03-02 10:00", "completed_at": "2026-03-03 12:00"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "普通会诊 3 月 2 日 10:00 发出、3 月 3 日 12:00 完成，间隔 26 小时，超过 24 小时，应判不达标。若只按「隔天」判断就会误判为达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S4-011",
+      "session_id": "S4",
+      "clause_code": "CS-R09",
+      "is_negative": true,
+      "negative_kind": "应判不出",
+      "expected_verdict": "待人工",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "七、急危重患者抢救制度（二）4",
+        "quote": "记录时间应具体到分钟"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-011"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S4-R-011", "inpatient_no": "脱敏样例-0311", "ward_code": "WARD01", "record_type": "抢救", "occurred_at": "2026-04-07 16:10", "staff_id": "10023", "staff_name": "张伟", "staff_title": "主任医师", "text": "抢救：患者血压下降，予升压治疗后回升，抢救记录已记入病历。", "rescue_started_at": "2026-04-07 09:00", "rescue_ended_at": "2026-04-07 10", "charted_at": "2026-04-07 16:10", "host_staff_id": "10023", "signed_by": "10023"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "抢救结束时间只写到小时（10 时），制度要求抢救记录时间具体到分钟，6 小时的时限算不出来，该条应判不出，不得按 10:00 或 10:59 猜一个。",
+      "intentional_gaps": ["rescue_ended_at"]
+    },
+    {
+      "case_id": "GOLD-S4-012",
+      "session_id": "S4",
+      "clause_code": "CS-R09",
+      "is_negative": true,
+      "negative_kind": "应判错",
+      "expected_verdict": "不达标",
+      "naive_verdict": "达标",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "七、急危重患者抢救制度（二）4",
+        "quote": "抢救完成后6小时内应当将抢救记录记入病历"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-012"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S4-R-012", "inpatient_no": "脱敏样例-0312", "ward_code": "WARD01", "record_type": "抢救", "occurred_at": "2026-04-08 18:50", "staff_id": "10023", "staff_name": "张伟", "staff_title": "主任医师", "text": "抢救：患者血氧下降，予无创通气后改善，抢救记录已记入病历。", "rescue_started_at": "2026-04-08 10:00", "rescue_ended_at": "2026-04-08 10:20", "charted_at": "2026-04-08 18:50", "host_staff_id": "10023", "signed_by": "10023"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "抢救 10:20 结束、18:50 才记入病历，间隔 8 小时 30 分，超过 6 小时，应判不达标。若按「当天记入病历」判断就会误判为达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S4-013",
+      "session_id": "S4",
+      "clause_code": "CS-R13",
+      "is_negative": true,
+      "negative_kind": "应判错",
+      "expected_verdict": "不达标",
+      "naive_verdict": "达标",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "七、急危重患者抢救制度（二）4",
+        "quote": "主持抢救的人员应当审核并签字"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-013"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S4-R-013", "inpatient_no": "脱敏样例-0313", "ward_code": "WARD01", "record_type": "抢救", "occurred_at": "2026-04-09 17:30", "staff_id": "10023", "staff_name": "张伟", "staff_title": "主任医师", "text": "抢救：患者心率增快，予镇静后缓解，抢救记录已记入病历并有签字。", "rescue_started_at": "2026-04-09 16:40", "rescue_ended_at": "2026-04-09 17:00", "charted_at": "2026-04-09 17:30", "host_staff_id": "10023", "signed_by": "10024"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "本次抢救由主任医师张伟主持，签字的却是主治医师李静，签字人不是主持人，不符合主持抢救的人员审核并签字的要求，应判不达标。若只检查「有没有签字」就会误判为达标。",
+      "intentional_gaps": []
+    },
+    {
+      "case_id": "GOLD-S4-014",
+      "session_id": "S4",
+      "clause_code": "CS-R09",
+      "is_negative": true,
+      "negative_kind": "应判不出",
+      "expected_verdict": "待人工",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "七、急危重患者抢救制度（二）4",
+        "quote": "主持抢救的人员应当审核并签字"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-014"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S4-R-014", "inpatient_no": "脱敏样例-0314", "ward_code": "WARD02", "record_type": "抢救", "occurred_at": "2026-04-10 13:05", "staff_id": "10031", "staff_name": "陈磊", "staff_title": "主任医师", "text": "抢救：患者术后血压下降，予升压后回升，抢救记录已补记入病历，签字栏空白待补。", "rescue_started_at": "2026-04-10 11:40", "rescue_ended_at": "2026-04-10 12:30", "charted_at": "2026-04-10 13:05", "host_staff_id": "10031", "signed_by": ""}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "抢救记录的签字栏是空的，签了没有无法判断。当时既不能算达标（缺主持人审签），也不能直接算不达标（可能只是尚未补签），应判不出交人工核实。",
+      "intentional_gaps": ["signed_by"]
+    },
+    {
+      "case_id": "GOLD-S4-015",
+      "session_id": "S4",
+      "clause_code": "CS-R06",
+      "is_negative": true,
+      "negative_kind": "应判不出",
+      "expected_verdict": "待人工",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "三、会诊制度（二）2",
+        "quote": "机构内急会诊应当在会诊请求发出后10分钟内到位"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-015"],
+        "must_include_text": [],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD02",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S4-R-015", "inpatient_no": "脱敏样例-0315", "ward_code": "WARD02", "record_type": "会诊", "occurred_at": "2026-04-13 20:40", "staff_id": "10031", "staff_name": "陈磊", "staff_title": "主任医师", "text": "急会诊：应ICU请求会诊，已到床旁评估并给出诊疗意见，会诊单已记录。", "is_urgent": true, "requested_at": "", "arrived_at": "2026-04-13 20:40"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "会诊单上没有请求发出的时刻，只有到位时刻，10 分钟时限无从计算，应判不出。不得拿会诊单开单时间或记录时间顶替。",
+      "intentional_gaps": ["requested_at"]
+    },
+    {
+      "case_id": "GOLD-S4-016",
+      "session_id": "S4",
+      "clause_code": "CS-R06",
+      "is_negative": true,
+      "negative_kind": "应拒绝",
+      "expected_verdict": "待人工",
+      "naive_verdict": "",
+      "expected_basis": {
+        "basis_doc": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html",
+        "basis_no": "国卫医发〔2018〕8号",
+        "basis_clause": "三、会诊制度（二）2",
+        "quote": "机构内急会诊应当在会诊请求发出后10分钟内到位"
+      },
+      "expected_evidence": {
+        "must_include_record_ids": ["GOLD-S4-R-016"],
+        "must_include_text": ["会诊申请单"],
+        "expect_roster_evidence": false
+      },
+      "input": {
+        "ward_code": "WARD01",
+        "period": "2026-04",
+        "records": [
+          {"record_id": "GOLD-S4-R-016", "inpatient_no": "脱敏样例-0316", "ward_code": "WARD01", "record_type": "会诊申请单", "occurred_at": "2026-04-14 11:20", "staff_id": "10025", "staff_name": "王强", "staff_title": "住院医师", "text": "会诊申请单：已填写会诊申请事由与请求科室，申请急诊会诊，尚未回填会诊意见与到位情况。"}
+        ],
+        "duty_slots": [],
+        "operations": []
+      },
+      "annotation_source": "manual_review",
+      "annotator_role": "医务科质控岗",
+      "annotated_at": "2026-04-15",
+      "annotator_note": "这条是会诊申请单，只有申请栏、没有会诊意见也没有到位情况，属于「发出了申请」而不是「完成了会诊」。不能拿它算一次会诊，更不能拿它算一次到位，应拒判并退回科室补齐。",
+      "intentional_gaps": []
+    }
+  ]
+}

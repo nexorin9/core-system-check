@@ -1,0 +1,312 @@
+{
+ "cases": [
+  {
+   "case_id": "STRESS-EDGE-0001",
+   "flavor": "no-operations",
+   "input": {
+    "duty_slots": [],
+    "operations": [
+     {
+      "ended_at": "2026-09-07 09:30",
+      "is_emergency": false,
+      "operation_no": "STRESS-OP-0001",
+      "staff_id": "80201",
+      "started_at": "2026-09-07 08:00"
+     }
+    ],
+    "period": "2026-09",
+    "records": [],
+    "ward_code": "WARD02"
+   },
+   "robustness": {
+    "expect": "空切片不崩；拒收/待人工如实留痕"
+   },
+   "stress_kind": "empty-edge"
+  },
+  {
+   "case_id": "STRESS-EDGE-0002",
+   "flavor": "no-operations",
+   "input": {
+    "duty_slots": [],
+    "operations": [
+     {
+      "ended_at": "2026-09-07 09:30",
+      "is_emergency": false,
+      "operation_no": "STRESS-OP-0002",
+      "staff_id": "80201",
+      "started_at": "2026-09-07 08:00"
+     }
+    ],
+    "period": "2026-09",
+    "records": [],
+    "ward_code": "WARD02"
+   },
+   "robustness": {
+    "expect": "空切片不崩；拒收/待人工如实留痕"
+   },
+   "stress_kind": "empty-edge"
+  },
+  {
+   "case_id": "STRESS-EDGE-0003",
+   "flavor": "no-records",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2026-09-07",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80201",
+      "staff_level": "中",
+      "staff_name": "林文博00"
+     }
+    ],
+    "operations": [],
+    "period": "2026-09",
+    "records": [],
+    "ward_code": "WARD02"
+   },
+   "robustness": {
+    "expect": "空切片不崩；拒收/待人工如实留痕"
+   },
+   "stress_kind": "empty-edge"
+  },
+  {
+   "case_id": "STRESS-EDGE-0004",
+   "flavor": "no-records",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2026-09-07",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80201",
+      "staff_level": "低",
+      "staff_name": "郭美玲00"
+     },
+     {
+      "day": "2026-09-07",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80202",
+      "staff_level": "低",
+      "staff_name": "徐文博01"
+     }
+    ],
+    "operations": [],
+    "period": "2026-09",
+    "records": [],
+    "ward_code": "WARD02"
+   },
+   "robustness": {
+    "expect": "空切片不崩；拒收/待人工如实留痕"
+   },
+   "stress_kind": "empty-edge"
+  },
+  {
+   "case_id": "STRESS-EDGE-0005",
+   "flavor": "no-slots",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-09",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5344",
+      "occurred_at": "2026-09-07 09:56",
+      "record_id": "STRESS-R-000005",
+      "record_type": "查房",
+      "staff_id": "80201",
+      "staff_name": "林海燕00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD02"
+     }
+    ],
+    "ward_code": "WARD02"
+   },
+   "robustness": {
+    "expect": "空切片不崩；拒收/待人工如实留痕"
+   },
+   "stress_kind": "empty-edge"
+  },
+  {
+   "case_id": "STRESS-EDGE-0006",
+   "flavor": "no-slots",
+   "input": {
+    "duty_slots": [],
+    "operations": [],
+    "period": "2026-09",
+    "records": [
+     {
+      "inpatient_no": "脱敏样例-5479",
+      "occurred_at": "2026-09-07 09:07",
+      "record_id": "STRESS-R-000006",
+      "record_type": "查房",
+      "staff_id": "80201",
+      "staff_name": "王建国00",
+      "staff_title": "住院医师",
+      "text": "查房记录：患者一般情况可，夜间睡眠尚可，嘱继续观察血压变化，复核生命体征并记录。",
+      "ward_code": "WARD02"
+     }
+    ],
+    "ward_code": "WARD02"
+   },
+   "robustness": {
+    "expect": "空切片不崩；拒收/待人工如实留痕"
+   },
+   "stress_kind": "empty-edge"
+  },
+  {
+   "case_id": "STRESS-EDGE-0007",
+   "flavor": "no-operations",
+   "input": {
+    "duty_slots": [],
+    "operations": [
+     {
+      "ended_at": "2026-09-07 09:30",
+      "is_emergency": false,
+      "operation_no": "STRESS-OP-0007",
+      "staff_id": "80201",
+      "started_at": "2026-09-07 08:00"
+     }
+    ],
+    "period": "2026-09",
+    "records": [],
+    "ward_code": "WARD02"
+   },
+   "robustness": {
+    "expect": "空切片不崩；拒收/待人工如实留痕"
+   },
+   "stress_kind": "empty-edge"
+  },
+  {
+   "case_id": "STRESS-EDGE-0008",
+   "flavor": "no-records",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2026-09-07",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80201",
+      "staff_level": "低",
+      "staff_name": "徐海燕00"
+     }
+    ],
+    "operations": [],
+    "period": "2026-09",
+    "records": [],
+    "ward_code": "WARD02"
+   },
+   "robustness": {
+    "expect": "空切片不崩；拒收/待人工如实留痕"
+   },
+   "stress_kind": "empty-edge"
+  },
+  {
+   "case_id": "STRESS-EDGE-0009",
+   "flavor": "no-operations",
+   "input": {
+    "duty_slots": [],
+    "operations": [
+     {
+      "ended_at": "2026-09-07 09:30",
+      "is_emergency": false,
+      "operation_no": "STRESS-OP-0009",
+      "staff_id": "80201",
+      "started_at": "2026-09-07 08:00"
+     }
+    ],
+    "period": "2026-09",
+    "records": [],
+    "ward_code": "WARD02"
+   },
+   "robustness": {
+    "expect": "空切片不崩；拒收/待人工如实留痕"
+   },
+   "stress_kind": "empty-edge"
+  },
+  {
+   "case_id": "STRESS-EDGE-0010",
+   "flavor": "no-records",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2026-09-07",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80202",
+      "staff_level": "高",
+      "staff_name": "孙文博01"
+     },
+     {
+      "day": "2026-09-07",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80201",
+      "staff_level": "中",
+      "staff_name": "徐海燕00"
+     }
+    ],
+    "operations": [],
+    "period": "2026-09",
+    "records": [],
+    "ward_code": "WARD02"
+   },
+   "robustness": {
+    "expect": "空切片不崩；拒收/待人工如实留痕"
+   },
+   "stress_kind": "empty-edge"
+  },
+  {
+   "case_id": "STRESS-EDGE-0011",
+   "flavor": "no-operations",
+   "input": {
+    "duty_slots": [],
+    "operations": [
+     {
+      "ended_at": "2026-09-07 09:30",
+      "is_emergency": false,
+      "operation_no": "STRESS-OP-0011",
+      "staff_id": "80201",
+      "started_at": "2026-09-07 08:00"
+     }
+    ],
+    "period": "2026-09",
+    "records": [],
+    "ward_code": "WARD02"
+   },
+   "robustness": {
+    "expect": "空切片不崩；拒收/待人工如实留痕"
+   },
+   "stress_kind": "empty-edge"
+  },
+  {
+   "case_id": "STRESS-EDGE-0012",
+   "flavor": "no-records",
+   "input": {
+    "duty_slots": [
+     {
+      "day": "2026-09-07",
+      "is_workday": true,
+      "shift": "白班",
+      "staff_id": "80202",
+      "staff_level": "中",
+      "staff_name": "郭海燕01"
+     }
+    ],
+    "operations": [],
+    "period": "2026-09",
+    "records": [],
+    "ward_code": "WARD02"
+   },
+   "robustness": {
+    "expect": "空切片不崩；拒收/待人工如实留痕"
+   },
+   "stress_kind": "empty-edge"
+  }
+ ],
+ "not_for_truth": "压力集只断言鲁棒性，不参与门槛计算；判定 truth 以人工标注的金标准夹具为准",
+ "stress_session": "STRESS-empty-edge",
+ "synthetic": true
+}

@@ -1,0 +1,25 @@
+# 科室级口径覆盖（任务 20 · M-A 分层选择器 · 第二层）
+#
+# 解析顺序：院级默认（catalog.yaml）→ **科室覆盖（本文件）** → 单批次豁免（批次级条目）。
+# 后层覆盖前层；每条生效口径记录来源层 hospital / ward / batch（见 clauses/selectors.py）。
+#
+# 按 ward_code 键控，可覆盖院级默认的 threshold / needs / fixability 等**口径字段**。
+# 依据字段（basis_doc / basis_no / basis_clause / clause_text）与条款身份字段
+# （clause_code / operator）**不可覆盖** —— 那是条款的法律依据，改了回指就断了。
+#
+# 格式：
+#   overrides:
+#     <ward_code>:
+#       <clause_code>:
+#         <可覆盖字段>: <新值>
+#
+# 例（示意，非真实口径）：
+#   overrides:
+#     WARD01:
+#       CS-R01:
+#         threshold: 3
+#         needs: [duty_roster, is_workday]
+#
+# 本期尚无科室覆盖 —— 留空映射。文件缺失或为空时，选择器退回院级默认。
+
+overrides: {}

@@ -1,0 +1,215 @@
+# 制度条款目录（数据化）· 核心制度执行核查系统
+#
+# 条款不是代码里的 if 分支，是带元数据的实体：
+#   clause_code / basis_doc / basis_no / basis_clause / clause_text /
+#   operator / threshold / fixability / needs（口径依赖项）/ 算子关键参数。
+#
+# 「依据」不是装饰字段：科主任追问「凭什么判我科室不达标」时，这条就是答案。
+# 每条 clause_text 都必须能在 basis_clause 指向的依据正文里找到
+# （clauses/basis/core_systems_18.txt，源自国卫医发〔2018〕8号 18 项全文；
+#  加载与测试用 gold/schema.py 的 BasisIndex 式比对强制，不许人肉保证）。
+#
+# 算子契约（operator / threshold 类型 / 关键参数）的单一真源在 clauses/binding.py；
+# 本文件的 operator 与 threshold 类型必须与之对齐，否则装载即报错。
+#
+# fixability 三态（auto / manual / exempt）取值理由逐条写在对应注释里。
+# exempt（本期豁免）是**批次级**动作（见 clauses/selectors.py 的单批次豁免层），
+# 条款默认态不用 exempt —— 14 条核心制度条款本身都属「要查」的范围。
+
+rule_set: v1
+
+clauses:
+  # ---- CS-R01 / CS-R02：三级查房制度（二）4 · 按日频次 ----
+
+  - clause_code: CS-R01
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    basis_clause: 二、三级查房制度（二）4
+    clause_text: 工作日每天至少查房2次
+    operator: daily_frequency
+    threshold: 2
+    workday: true
+    # fixability=manual：查房是临床动作，系统只能计数；漏查不能自动「补出」一次查房，须人工核实补记。
+    fixability: manual
+    needs: [duty_roster, is_workday]
+
+  - clause_code: CS-R02
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    basis_clause: 二、三级查房制度（二）4
+    clause_text: 非工作日每天至少查房1次
+    operator: daily_frequency
+    threshold: 1
+    workday: false
+    # fixability=manual：同 CS-R01，非工作日查房属临床动作，人工核实。
+    fixability: manual
+    needs: [duty_roster, is_workday]
+
+  # ---- CS-R03 / CS-R04：三级查房制度（二）4 · 按周级别频次 ----
+
+  - clause_code: CS-R03
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    basis_clause: 二、三级查房制度（二）4
+    clause_text: 三级医师中最高级别的医师每周至少查房2次
+    operator: weekly_level_frequency
+    threshold: 2
+    level: 高级
+    # fixability=manual：周频次查房属临床动作，且级别口径依赖排班 staff_level，人工核实。
+    fixability: manual
+    needs: [duty_roster, staff_level, is_workday]
+
+  - clause_code: CS-R04
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    basis_clause: 二、三级查房制度（二）4
+    clause_text: 中间级别的医师每周至少查房3次
+    operator: weekly_level_frequency
+    threshold: 3
+    level: 中级
+    # fixability=manual：同 CS-R03。
+    fixability: manual
+    needs: [duty_roster, staff_level, is_workday]
+
+  # ---- CS-R05：三级查房制度（二）4 · 术者术后查房时限 ----
+
+  - clause_code: CS-R05
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    basis_clause: 二、三级查房制度（二）4
+    clause_text: 术者必须亲自在术前和术后24小时内查房
+    operator: deadline
+    threshold:
+      amount: 24
+      unit: hour
+    deadline_id: postop_round
+    # fixability=manual：术后查房时限是临床事实，超时不能自动补救，须人工说明与补记。
+    fixability: manual
+    needs: [operation_event]
+
+  # ---- CS-R06 / CS-R07：会诊制度（二）2 · 到位 / 完成时限 ----
+
+  - clause_code: CS-R06
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    basis_clause: 三、会诊制度（二）2
+    clause_text: 机构内急会诊应当在会诊请求发出后10分钟内到位
+    operator: deadline
+    threshold:
+      amount: 10
+      unit: minute
+    deadline_id: emergency_consult
+    # fixability=manual：急会诊到位时限是临床事实，且依赖分钟精度，人工核实。
+    fixability: manual
+    needs: [minute_precision]
+
+  - clause_code: CS-R07
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    basis_clause: 三、会诊制度（二）2
+    clause_text: 普通会诊应当在会诊发出后24小时内完成
+    operator: deadline
+    threshold:
+      amount: 24
+      unit: hour
+    deadline_id: routine_consult
+    # fixability=manual：普通会诊完成时限是临床事实，人工核实。
+    fixability: manual
+    needs: []
+
+  # ---- CS-R08：疑难病例讨论制度（二）4 · 参与人数 ----
+
+  - clause_code: CS-R08
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    basis_clause: 六、疑难病例讨论制度（二）4
+    clause_text: 参加疑难病例讨论成员中应当至少有2人具有主治及以上专业技术职务任职资格
+    operator: participant_count
+    threshold: 2
+    min_title: 主治医师及以上
+    # fixability=manual：讨论人员职称构成属组织安排，系统只能计数，不能自动「凑人」。
+    fixability: manual
+    needs: []
+
+  # ---- CS-R09：急危重患者抢救制度（二）4 · 抢救记录时限 ----
+
+  - clause_code: CS-R09
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    basis_clause: 七、急危重患者抢救制度（二）4
+    clause_text: 抢救完成后6小时内应当将抢救记录记入病历
+    operator: deadline
+    threshold:
+      amount: 6
+      unit: hour
+    deadline_id: rescue_chart
+    # fixability=manual：抢救记录入病历的时限与分钟精度涉及医疗安全，补记须主持人审核，不能全自动。
+    fixability: manual
+    needs: [minute_precision]
+
+  # ---- CS-R10 / CS-R11：术前讨论制度（二）1 /（二）4 · 存在性 ----
+
+  - clause_code: CS-R10
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    basis_clause: 八、术前讨论制度（二）1
+    clause_text: 除以紧急抢救生命为目的的急诊手术外，所有住院患者手术必须实施术前讨论，术者必须参加
+    operator: existence_check
+    # threshold 留空：存在性判定（有术前讨论 ∧ 术者参加 ∧ 非急诊），无数值阈值。急诊手术走批次豁免（selectors）。
+    check_id: preop_discussion_present
+    # fixability=manual：术前讨论是临床活动，缺讨论不能自动「补出」，须人工核实。
+    fixability: manual
+    needs: []
+
+  - clause_code: CS-R11
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    basis_clause: 八、术前讨论制度（二）4
+    clause_text: 术前讨论的结论应当记入病历
+    operator: existence_check
+    # threshold 留空：存在性判定（结论段已记入病历），无数值阈值。
+    check_id: preop_conclusion_recorded
+    # fixability=auto：结论未记入病历属文书缺口，系统可自动提示补录结论段，留人工确认。
+    fixability: auto
+    needs: []
+
+  # ---- CS-R12：危急值报告制度（二）6 · 三要素齐全 ----
+
+  - clause_code: CS-R12
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    basis_clause: 十四、危急值报告制度（二）6
+    clause_text: 确保危急值信息报告全流程的人员、时间、内容等关键要素可追溯
+    operator: element_completeness
+    threshold: [人员, 时间, 内容]
+    # fixability=auto：处置登记缺要素属文书缺口，系统可自动提示补录缺失要素，留人工确认。
+    fixability: auto
+    needs: []
+
+  # ---- CS-R13：急危重患者抢救制度（二）4 · 审核签字要素 ----
+
+  - clause_code: CS-R13
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    basis_clause: 七、急危重患者抢救制度（二）4
+    clause_text: 主持抢救的人员应当审核并签字
+    operator: element_completeness
+    threshold: [电子签名, 签署人一致]
+    # fixability=auto：缺电子签名 / 签署人不一致属文书要素缺口，系统可自动提示补签与核对，留人工确认。
+    fixability: auto
+    needs: []
+
+  # ---- CS-R14：语义条款（模型判定，无阈值） ----
+
+  - clause_code: CS-R14
+    basis_doc: domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html
+    basis_no: 国卫医发〔2018〕8号
+    # CS-R14 是「这次记录算不算一次符合制度定义的行为」的语义判定，依据指向制度**定义**。
+    # 金标准用例按记录类型回指不同定义（三级查房 / 会诊）；目录缺省取三级查房定义作为主依据。
+    basis_clause: 二、三级查房制度（一）定义
+    clause_text: 由不同级别的医师以查房的形式实施患者评估、制定与调整诊疗方案、观察诊疗效果等医疗活动的制度
+    operator: semantic
+    # threshold 留空：语义条款无阈值，交 ModelGateway 判定（见 spec.md §9）。
+    # fixability=manual：语义结论一律「待人工判定」，模型不得自动推进状态（spec.md §9 人工责任边界）。
+    fixability: manual
+    needs: [semantic_channel]
